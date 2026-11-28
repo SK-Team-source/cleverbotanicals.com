@@ -1,10 +1,13 @@
 {
   "/_not-found/page": "app/_not-found/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
   "/page": "app/page.js",
-  "/[locale]/collections/[handle]/page": "app/[locale]/collections/[handle]/page.js",
-  "/[locale]/products/[handle]/page": "app/[locale]/products/[handle]/page.js",
+  "/[locale]/legal/page": "app/[locale]/legal/page.js",
   "/[locale]/contact/page": "app/[locale]/contact/page.js",
-  "/[locale]/products/page": "app/[locale]/products/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
   "/[locale]/about/page": "app/[locale]/about/page.js",
-  "/[locale]/page": "app/[locale]/page.js"
+  "/[locale]/products/[handle]/page": "app/[locale]/products/[handle]/page.js",
+  "/[locale]/collections/[handle]/page": "app/[locale]/collections/[handle]/page.js",
+  "/[locale]/products/page": "app/[locale]/products/page.js"
 }

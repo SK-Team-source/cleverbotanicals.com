@@ -1,33 +1,33 @@
 1:"$Sreact.fragment"
 2:I[9766,[],""]
 3:I[8924,[],""]
-4:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-c96b184493c316db.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],""]
+4:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],""]
 7:I[4431,[],"OutletBoundary"]
 9:I[5278,[],"AsyncMetadataOutlet"]
 b:I[4431,[],"ViewportBoundary"]
 d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[7150,[],""]
-:HL["/_next/static/css/8ea312f69f9b094e.css","style"]
-0:{"P":null,"b":"gTeIz40fjC8RZNb1_SELV","p":"","c":["","pt"],"i":false,"f":[[["",{"children":[["locale","pt","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/8ea312f69f9b094e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","pt","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-c96b184493c316db.js","450","static/chunks/app/%5Blocale%5D/layout-f29e81a2691ae98a.js"],"default"]
-12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-c96b184493c316db.js","450","static/chunks/app/%5Blocale%5D/layout-f29e81a2691ae98a.js"],"BagProvider"]
-13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-c96b184493c316db.js","450","static/chunks/app/%5Blocale%5D/layout-f29e81a2691ae98a.js"],"default"]
-14:I[6979,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-c96b184493c316db.js","450","static/chunks/app/%5Blocale%5D/layout-f29e81a2691ae98a.js"],"default"]
-5:["$","$L11",null,{"locale":"pt","children":["$","$L12",null,{"locale":"pt","children":[["$","$L13",null,{"locale":"pt"}],["$","main",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L4",null,{"href":"/pt","className":"footer-logo","children":["$","img",null,{"className":"footer-brand-logo","src":"/clever-botanics-footer-logo.webp","alt":"Clever Botanics"}]}],["$","p",null,{"children":"Produtos botânicos selecionados com cuidado. Explore aqui e compre em segurança na Clever Botanics."}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Explorar"}],["$","$L4",null,{"href":"/pt/products","children":"Todos os produtos"}],["$","$L4",null,{"href":"/pt/collections/most-popular","children":"Mais populares"}],["$","$L4",null,{"href":"/pt/about","children":"A nossa história"}],["$","$L4",null,{"href":"/pt/contact","children":"Contacto"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Loja"}],["$","a",null,{"href":"https://cleverbotanics.com/","target":"_blank","rel":"noopener noreferrer","children":["Clever Botanics na Shopify"," ↗"]}],["$","a",null,{"href":"https://cleverbotanics.com/policies/privacy-policy","target":"_blank","rel":"noopener noreferrer","children":["Política de privacidade da Shopify"," ↗"]}],["$","p",null,{"className":"footer-legal","children":"Apenas informação sobre produtos. Não são feitas alegações médicas. Consulte os critérios de elegibilidade e as restrições na Shopify."}]]}]]}],["$","div",null,{"className":"footer-bottom","children":[["$","span",null,{"children":["© ",2026," Clever Botanics"]}],["$","span",null,{"children":"Apenas maiores de 18 anos · Quando indicado, o THC é inferior a 0,2%; consulte cada produto na Shopify."}]]}]]}]}],["$","$L14",null,{"locale":"pt"}]]}]}]
+:HL["/_next/static/css/55dee3d24ec41a23.css","style"]
+0:{"P":null,"b":"RXMaEtzFfuZlhFnX6FBZS","p":"","c":["","pt"],"i":false,"f":[[["",{"children":[["locale","pt","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/55dee3d24ec41a23.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","pt","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-41392b51865950ce.js"],"default"]
+12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-41392b51865950ce.js"],"BagProvider"]
+13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-41392b51865950ce.js"],"default"]
+14:I[6979,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-41392b51865950ce.js"],"default"]
+15:I[1602,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-41392b51865950ce.js"],"default"]
+5:["$","$L11",null,{"locale":"pt","children":["$","$L12",null,{"locale":"pt","children":[["$","$L13",null,{"locale":"pt"}],["$","main",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L4",null,{"href":"/pt","className":"footer-logo","children":["$","img",null,{"className":"footer-brand-logo","src":"/clever-botanics-footer-logo.webp","alt":"Clever Botanics"}]}],["$","p",null,{"children":"Produtos botânicos selecionados com cuidado. Explore aqui e compre em segurança na Clever Botanics."}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Explorar"}],["$","$L4",null,{"href":"/pt/products","children":"Todos os produtos"}],["$","$L4",null,{"href":"/pt/collections/most-popular","children":"Mais populares"}],["$","$L4",null,{"href":"/pt/about","children":"A nossa história"}],["$","$L4",null,{"href":"/pt/contact","children":"Contacto"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Loja"}],["$","a",null,{"href":"https://cleverbotanics.com/","target":"_blank","rel":"noopener noreferrer","children":["Clever Botanics na Shopify"," ↗"]}],["$","a",null,{"href":"https://cleverbotanics.com/policies/privacy-policy","target":"_blank","rel":"noopener noreferrer","children":["Política de privacidade da Shopify"," ↗"]}],["$","$L4",null,{"href":"/pt/legal","children":"Legal / Imprint"}],["$","a",null,{"href":"mailto:sales@cleverbotanics.com","children":"sales@cleverbotanics.com"}]]}]]}],["$","div",null,{"className":"footer-bottom","children":[["$","div",null,{"className":"footer-bottom-cell","children":[["$","span",null,{"className":"footer-bottom-label","children":"Company"}],["$","span",null,{"children":"The Greensome Ltd · No. 11743419"}]]}],["$","div",null,{"className":"footer-bottom-cell","children":[["$","span",null,{"className":"footer-bottom-label","children":"Registered office"}],["$","span",null,{"children":"41 Brushfield Way, Knaphill, Woking, Surrey, GU21 2TQ, United Kingdom"}]]}],["$","div",null,{"className":"footer-bottom-cell footer-bottom-notes","children":[["$","span",null,{"children":["© ",2026," Clever Botanics"]}],["$","span",null,{"children":["Apenas informação sobre produtos. Não são feitas alegações médicas. Consulte os critérios de elegibilidade e as restrições na Shopify."," ","Apenas maiores de 18 anos · Quando indicado, o THC é inferior a 0,2%; consulte cada produto na Shopify."]}]]}]]}]]}]}],["$","$L14",null,{"locale":"pt"}],["$","$L15",null,{"locale":"pt"}]]}]}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-a:{"metadata":[["$","title","0",{"children":"Clever Botanics | Botanical Discovery"}],["$","meta","1",{"name":"description","content":"Explore the Clever Botanics product collection. Browse products and complete purchases on the official Shopify store."}]],"error":null,"digest":"$undefined"}
+a:{"metadata":[["$","title","0",{"children":"Explore as nossas coleções | Clever Botanics"}],["$","meta","1",{"name":"description","content":"De flores de cânhamo a essenciais para o dia a dia, encontre a gama ideal para si."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://cleverbotanicals.com/pt"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://cleverbotanicals.com/en"}],["$","link","5",{"rel":"alternate","hrefLang":"fr","href":"https://cleverbotanicals.com/fr"}],["$","link","6",{"rel":"alternate","hrefLang":"de","href":"https://cleverbotanicals.com/de"}],["$","link","7",{"rel":"alternate","hrefLang":"es","href":"https://cleverbotanicals.com/es"}],["$","link","8",{"rel":"alternate","hrefLang":"pt","href":"https://cleverbotanicals.com/pt"}],["$","link","9",{"rel":"alternate","hrefLang":"pl","href":"https://cleverbotanicals.com/pl"}]],"error":null,"digest":"$undefined"}
 f:"$a:metadata"
-15:I[2704,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-c96b184493c316db.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
-6:[["$","$L15",null,{"slides":[{"badge":"Botânicos selecionados com cuidado","title":"Sinta-se bem,","titleEm":"naturalmente.","description":"Descubra uma seleção cuidada de CBD, cânhamo e produtos botânicos de fornecedores de confiança, pensada para os seus rituais diários.","src":"/autumn-lakeside-banner.png","alt":"Amigas partilham um momento de outono junto ao lago"},{"badge":"Explore a gama Clever Botanics","title":"Encontre um","titleEm":"novo favorito.","description":"Explore produtos botânicos e essenciais de cânhamo nas nossas coleções.","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"Óleos de CBD e produtos botânicos"},{"badge":"Catálogo oficial Shopify","title":"Descubra","titleEm":"com confiança.","description":"Consulte os detalhes dos produtos e escolha os seus favoritos. O pagamento é processado pela loja oficial Shopify.","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"Flores e ervas de cânhamo CBD"}],"primaryHref":"/pt/products","primaryLabel":"Descobrir a coleção","secondaryHref":"https://cleverbotanics.com/collections/most-popular","secondaryLabel":"Visitar a loja oficial","metrics":[{"value":84,"label":"Produtos no catálogo"},{"value":4,"label":"Coleções em destaque"},{"value":"Shopify","label":"Pagamento pela Shopify"}],"labels":{"carousel":"Banners botânicos em destaque","metrics":"Detalhes do catálogo","previous":"Banner anterior","next":"Banner seguinte","showSlide":"Mostrar banner"}}],["$","section",null,{"className":"trust-bar","aria-label":"Os nossos compromissos","children":["$","div",null,{"className":"container trust-bar-inner","children":[["$","div","Botânicos selecionados com cuidado",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",1]}],["$","div",null,{"children":[["$","strong",null,{"children":"Botânicos selecionados com cuidado"}],["$","span",null,{"children":"Explore os produtos das nossas coleções."}]]}]]}],["$","div","Fornecedores de confiança do Reino Unido e da Europa",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",2]}],["$","div",null,{"children":[["$","strong",null,{"children":"Fornecedores de confiança do Reino Unido e da Europa"}],["$","span",null,{"children":"Consulte os detalhes em cada produto."}]]}]]}],["$","div","Relatórios de laboratórios independentes",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",3]}],["$","div",null,{"children":[["$","strong",null,{"children":"Relatórios de laboratórios independentes"}],["$","span",null,{"children":"Verifique os relatórios disponíveis na página original do produto."}]]}]]}],["$","div","Mais de 2 400 avaliações de clientes",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",4]}],["$","div",null,{"children":[["$","strong",null,{"children":"Mais de 2 400 avaliações de clientes"}],["$","span",null,{"children":"Leia as opiniões dos clientes no Trustpilot."}]]}]]}]]}]}],["$","section",null,{"className":"section collection-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"ENCONTRE O SEU FAVORITO"}],["$","h2",null,{"children":"Explore as nossas coleções"}]]}],["$","p",null,{"children":"De flores de cânhamo a essenciais para o dia a dia, encontre a gama ideal para si."}]]}],["$","div",null,{"className":"category-grid","children":[["$","$L4","oil-concentrates",{"className":"category-card category-oil-concentrates","href":"/pt/collections/oil-concentrates","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",1," · ","CLEVER BOTANICS / COLEÇÃO"]}],"$L16"]}],"$L17"]}],"$L18","$L19","$L1a"]}]]}]}],"$L1b","$L1c","$L1d"]
-1e:I[8535,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-c96b184493c316db.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
-16:["$","span",null,{"className":"category-count-pill","children":"20 produtos"}]
+16:I[2704,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
+6:[["$","$L16",null,{"slides":[{"badge":"Botânicos selecionados com cuidado","title":"Sinta-se bem,","titleEm":"naturalmente.","description":"Descubra uma seleção cuidada de CBD, cânhamo e produtos botânicos de fornecedores de confiança, pensada para os seus rituais diários.","src":"/autumn-lakeside-banner.png","alt":"Amigas partilham um momento de outono junto ao lago"},{"badge":"Explore a gama Clever Botanics","title":"Encontre um","titleEm":"novo favorito.","description":"Explore produtos botânicos e essenciais de cânhamo nas nossas coleções.","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"Óleos de CBD e produtos botânicos"},{"badge":"Catálogo oficial Shopify","title":"Descubra","titleEm":"com confiança.","description":"Consulte os detalhes dos produtos e escolha os seus favoritos. O pagamento é processado pela loja oficial Shopify.","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"Flores e ervas de cânhamo CBD"}],"primaryHref":"/pt/products","primaryLabel":"Descobrir a coleção","secondaryHref":"https://cleverbotanics.com/collections/most-popular","secondaryLabel":"Visitar a loja oficial","metrics":[{"value":22,"label":"Produtos no catálogo"},{"value":4,"label":"Coleções em destaque"},{"value":"Shopify","label":"Pagamento pela Shopify"}],"labels":{"carousel":"Banners botânicos em destaque","metrics":"Detalhes do catálogo","previous":"Banner anterior","next":"Banner seguinte","showSlide":"Mostrar banner"}}],["$","section",null,{"className":"trust-bar","aria-label":"Os nossos compromissos","children":["$","div",null,{"className":"container trust-bar-inner","children":[["$","div","Botânicos selecionados com cuidado",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",1]}],["$","div",null,{"children":[["$","strong",null,{"children":"Botânicos selecionados com cuidado"}],["$","span",null,{"children":"Explore os produtos das nossas coleções."}]]}]]}],["$","div","Fornecedores de confiança do Reino Unido e da Europa",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",2]}],["$","div",null,{"children":[["$","strong",null,{"children":"Fornecedores de confiança do Reino Unido e da Europa"}],["$","span",null,{"children":"Consulte os detalhes em cada produto."}]]}]]}],["$","div","Relatórios de laboratórios independentes",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",3]}],["$","div",null,{"children":[["$","strong",null,{"children":"Relatórios de laboratórios independentes"}],["$","span",null,{"children":"Verifique os relatórios disponíveis na página original do produto."}]]}]]}],["$","div","Avaliações de clientes",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",4]}],["$","div",null,{"children":[["$","strong",null,{"children":"Avaliações de clientes"}],["$","span",null,{"children":"Consulte as opiniões atuais no Trustpilot."}]]}]]}]]}]}],["$","section",null,{"className":"section collection-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"ENCONTRE O SEU FAVORITO"}],["$","h2",null,{"children":"Explore as nossas coleções"}]]}],["$","p",null,{"children":"De flores de cânhamo a essenciais para o dia a dia, encontre a gama ideal para si."}]]}],["$","div",null,{"className":"category-grid","children":[["$","$L4","oil-concentrates",{"className":"category-card category-oil-concentrates","href":"/pt/collections/oil-concentrates","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",1," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"11 produtos"}]]}],"$L17"]}],"$L18","$L19","$L1a"]}]]}]}],"$L1b","$L1c","$L1d"]
+1e:I[8535,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
 17:["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Óleos e concentrados selecionados com cuidado"}],["$","h3",null,{"children":"Óleos e concentrados de CBD"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 3,99 £"}]]}]]}]
-18:["$","$L4","cbd-flowers-herbs",{"className":"category-card category-cbd-flowers-herbs","href":"/pt/collections/cbd-flowers-herbs","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",2," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"59 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Flores e ervas de cânhamo biológico"}],["$","h3",null,{"children":"Flores de cânhamo CBD"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 2,00 £"}]]}]]}]]}]
-19:["$","$L4","vape-organic-terpenes",{"className":"category-card category-vape-organic-terpenes","href":"/pt/collections/vape-organic-terpenes","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/products/Indica_Bundle_400x.jpg?v=1772964414","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",3," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"8 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Conjuntos botânicos, aromas e muito mais"}],["$","h3",null,{"children":"Conjuntos CBD e vape"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 10,00 £"}]]}]]}]]}]
-1a:["$","$L4","outlet",{"className":"category-card category-outlet","href":"/pt/collections/outlet","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/25mg_CBD_Gummies_400x.jpg?v=1772950744","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",4," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"32 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Descubra ofertas sazonais e produtos especiais"}],["$","h3",null,{"children":"Oportunidades e outlet CBD"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 7,00 £"}]]}]]}]]}]
-1f:Tef8,Creatine + CBD & CBG is an advanced performance formula designed to support strength, endurance, recovery, and mental clarity . This innovative blend combines 100% pure micronised creatine monohydrate with high-quality CBD and CBG isolates derived from hemp , creating a unique supplement suitable for athletes, fitness enthusiasts, and anyone seeking optimal physical and mental performance.
+18:["$","$L4","cbd-flowers-herbs",{"className":"category-card category-cbd-flowers-herbs","href":"/pt/collections/cbd-flowers-herbs","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",2," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"0 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Flores e ervas de cânhamo biológico"}],["$","h3",null,{"children":"Flores de cânhamo CBD"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],""]}]]}]]}]
+19:["$","$L4","outlet",{"className":"category-card category-outlet","href":"/pt/collections/outlet","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/25mg_CBD_Gummies_400x.jpg?v=1772950744","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",3," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"5 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Descubra ofertas sazonais e produtos especiais"}],["$","h3",null,{"children":"Oportunidades e outlet CBD"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 15,00 £"}]]}]]}]]}]
+1a:["$","$L4","wellness",{"className":"category-card category-wellness","href":"/pt/collections/wellness","children":[["$","img",null,{"className":"category-card-image","src":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/greensome_tea.jpg?v=1657634401","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",4," · ","CLEVER BOTANICS / COLEÇÃO"]}],["$","span",null,{"className":"category-count-pill","children":"10 produtos"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Favoritos para todos os dias de fornecedores de confiança"}],["$","h3",null,{"children":"Bem-estar botânico"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explorar coleção"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"A partir de 3,99 £"}]]}]]}]]}]
+1f:Tefe,Creatine + CBD & CBG is an advanced performance formula designed to support strength, endurance, recovery, and mental clarity . This innovative blend combines 100% pure micronised creatine monohydrate with high-quality CBD and CBG isolates derived from hemp , creating a unique supplement suitable for athletes, fitness enthusiasts, and anyone seeking optimal physical and mental performance.
 
 Creatine is one of the most researched and trusted supplements in sports nutrition, widely known for supporting explosive strength, power output, and muscle recovery . When combined with cannabinoids such as CBD (Cannabidiol) and CBG (Cannabigerol) , this formula provides additional support for recovery, balance, and focus , making it ideal for both training and everyday wellness.
 
@@ -114,7 +114,7 @@ This product is manufactured with high-quality ingredients and minimal processin
 
 The creatine used is micronised , allowing it to dissolve more easily in liquids and improving absorption.
 
-The cannabinoids used are pure isolates derived from hemp , ensuring precise dosing and THC-free formulation .
+The cannabinoids used are pure isolates derived from hemp , ensuring precise dosing and THC under 0.2% formulation .
 
 Allergen Information
 
@@ -133,7 +133,7 @@ Clever Botanics
 A trusted UK supplier of premium hemp and CBD products, committed to quality, transparency, and innovation in wellness and performance nutrition .1b:["$","section",null,{"className":"section section-cream product-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"ALGUNS DOS NOSSOS FAVORITOS"}],["$","h2",null,{"children":"Produtos em destaque"}]]}],["$","$L4",null,{"className":"text-link section-all-link","href":"/pt/products","children":["Todos os produtos"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],["$","div",null,{"className":"product-grid","children":[["$","$L1e","15301021008258",{"product":{"id":"15301021008258","handle":"neuro-energetic-daily-blend","title":"Creatine + CBD & CBG – Ultimate Performance Blend","description":"$1f","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/holisticcoverageofourblend.webp?v=1774371699","alt":"Creatine + CBD & CBG – Ultimate Performance Blend","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["CBD for Athletes","CBG","Creatine","Eden Aromata","Inflammation Support","Muscle Recovery","Performance Blend","Post-Workout","Sports Nutrition"],"variants":[{"id":"56507135590786","cartId":"56507135590786","title":"Default Title","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"all","collections":["all"],"url":"https://cleverbotanics.com/products/neuro-energetic-daily-blend"},"locale":"pt"}],"$L20","$L21","$L22"]}],false]}]}]
 1c:["$","section",null,{"className":"story-strip","children":["$","div",null,{"className":"container story-grid","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow light","children":"UMA ESCOLHA MAIS CONSCIENTE"}],["$","h2",null,{"children":["As boas escolhas fazem"," ",["$","em",null,{"children":"florescer coisas boas."}]]}]]}],["$","div",null,{"children":[["$","p",null,{"children":"Reunimos marcas botânicas de confiança, informação clara sobre os produtos e uma abordagem cuidada à qualidade, para que possa explorar com confiança."}],["$","$L4",null,{"className":"btn btn-light","href":"/pt/about","children":["Conheça-nos"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
 1d:["$","section",null,{"className":"review-strip","children":["$","div",null,{"className":"container review-strip-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"UMA COMUNIDADE QUE REGRESSA"}],["$","h2",null,{"children":"A confiança de milhares de clientes satisfeitos."}]]}],["$","a",null,{"className":"review-link","href":"https://uk.trustpilot.com/review/cleverbotanics.com","target":"_blank","rel":"noopener noreferrer","children":[["$","span",null,{"className":"review-stars","aria-label":"Cinco estrelas","children":"★★★★★"}],["$","span",null,{"children":["Leia as nossas avaliações no Trustpilot"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
-23:Tdac,Discover the power of nature with our Imperial Organic Mushroom Powder Blend , a premium formulation designed to support your overall wellness naturally.
+23:Tda3,Discover the power of nature with our Imperial Organic Mushroom Powder Blend , a premium formulation designed to support your overall wellness naturally.
 
 This high-quality blend combines carefully selected organic mushrooms known for their beneficial properties. It is ideal for those looking to enhance their daily routine with a natural, plant-based supplement.
 
@@ -141,7 +141,6 @@ Rich in nutrients and antioxidants, this mushroom powder supports immunity, prom
 
 Perfect for mixing into your favorite drinks, smoothies, or recipes.
 
-BIG SALE
 60g   - ONLY £28 (after discount)
 
 This product is a unique blend of seven powerful medicinal mushrooms , carefully selected for their synergistic health benefits:
@@ -191,7 +190,7 @@ It adheres to strict standards and holds multiple certifications, being Certifie
 Order now and start feeling the difference in your overall health and well-being.
 
 CBD should not be used as a substitute for prescribed medications without consulting with a healthcare professional first. As always, maintaining a healthy lifestyle and working with your doctor to manage your blood pressure is key to achieving optimal health.20:["$","$L1e","6876838723702",{"product":{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$23","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},"locale":"pt"}]
-24:Taa8,Discover a delightful and delicious way to integrate the benefits of CBD into your daily routine with Blissful Botanicals CBD Fruit Gummies! Crafted with care and bursting with natural fruit flavor, these chewable treats make experiencing the potential wellness advantages of CBD a truly enjoyable experience. Each gummy is precisely infused with premium, broad-spectrum CBD, derived from organically grown hemp, ensuring you receive the calming effects without any THC.
+24:Ta95,Discover a delightful and delicious way to integrate the benefits of CBD into your daily routine with Blissful Botanicals CBD Fruit Gummies! Crafted with care and bursting with natural fruit flavor, these chewable treats make experiencing the potential wellness advantages of CBD a truly enjoyable experience. Each gummy is precisely infused with premium, broad-spectrum CBD, derived from organically grown hemp, ensuring you receive the calming effects without any THC.
 
 Key Features:
 
@@ -207,8 +206,8 @@ Easy & Convenient Dosing: No droppers, no measuring – just pop a gummy! Our pr
 •
 Vegan & Gluten-Free: Made with plant-based ingredients and free from gluten, our gummies cater to various dietary preferences, ensuring everyone can enjoy the benefits.
 
-BIG SALE NOW ON - 50 Gummies - ONLY £32 (after discount)
-Free Sample with every order
+ NOW ON - 50 Gummies - ONLY £32 (after discount)
+ with every order
 
 Potential Benefits:
 
@@ -238,196 +237,61 @@ Available Sizes:
 Why Choose Blissful Botanicals ? At Blissful Botanicals, we believe in harnessing the power of nature to enhance your well-being. Our CBD Fruit Gummies are a testament to our commitment to quality, efficacy, and deliciousness. We ensure every batch meets the highest standards, so you can trust you're getting a product that truly works.
 
 Experience the difference a little bliss can make. Add Blissful Botanicals CBD Fruit Gummies to your wellness routine today!21:["$","$L1e","15004004352386",{"product":{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"25mg CBD Fruit Gummies","description":"$24","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},"locale":"pt"}]
-25:T1b8b,GreenHouse Amnesia  Haze :
+25:T9e3,Deep, Restorative Sleep Starts Here
 
-1g
-5g
-10g
-20g
+Fresh stock has arrived. In today’s fast-paced world, stress, anxiety, and irregular schedules can take a toll on your sleep quality. If you often find yourself tossing and turning at night, waking up groggy, or struggling to maintain a healthy sleep cycle, our  CBD Softgels with Melatonin offer the perfect solution.
 
-£7.20/g
-£6.40/g
-£6.00/g
-£5.20/g
+Formulated with high-quality CBD and melatonin , these softgels work together to promote relaxation , regulate your natural sleep-wake cycle , and enhance sleep quality all without the side effects of traditional sleep aids.
 
-We now have the new Royal Amnesia Haze and Greenhouse Amnesia Haze available in stock, with a slight price reduction on the Royal Amnesia Haze. The  Royal Amnesia Haze is produced in an indoor facility in Italy, while the Greenhouse Amnesia Haze is cultivated in a Greenhouse environment. Royal Amnesia Sativa-dominant hybrids and the Greenhouse Amnesia Haze are 50/50 sativa/indica hybrids known for their CBD potency and low THC levels, meaning they won't leave you with severely impaired memory.
+ NOW ON - 50 Softgels - ONLY £28 (after discount)
+ with every order
 
-Their earthy aroma, like the Imperial Amnesia Haze, is enriched with mellow juniper and elderflower undertones. Although Sativa-dominant, our testers found Royal Amnesia leans slightly more toward a hybrid. It offers a mild, relaxing, and uplifting effect without sedation. The high CBD content is beneficial for anti-inflammatory purposes, pain management, sedation, and promoting better sleep.
+Why Choose CBD Softgels with Melatonin?
 
-Please ensure you're purchasing these products in countries where they are legal and consult your doctor before using them.
+✔ Enhanced Sleep Quality – Combines CBD’s calming effects with melatonin’s sleep-supporting properties for deeper, uninterrupted rest .
 
-Indoor Royal Amnesia  Haze :
+✔  Fast & Long-Lasting Absorption – Softgel format ensures consistent and efficient absorption for extended benefits throughout the night.
 
-1g
-5g
-10g
-20g
+✔  Precise, Pre-Measured Dosage – No more guesswork—each softgel contains the perfect blend of CBD & melatonin .
 
-£9.60/g
-£8.80/g
-£8.00/g
-£7.60/g
+✔  Non-Psychoactive & Legal – Contains less than 0.2% THC , ensuring you get all the benefits without intoxication .
 
-BIG SALE
+✔  All-Natural, Non-Habit Forming – A safe, plant-based alternative to pharmaceutical sleep aids.
 
-Royal Indoor  1g ONL10.40 or less (after discount)
-Greenhouse 1g ONLY £7.2 or less (after discount)
+✔  Supports Relaxation & Stress Relief – Helps calm the mind and ease anxiety , allowing your body to transition smoothly into sleep.
 
-Free surprise sample with every order
+✔  Convenient & Travel-Friendly – Easy to carry and take on the go, making it ideal for jet lag relief or travel-related sleep disruptions.
 
-Traditionally, the official use of the flowers is as Tea mixed with a bit of milk and coconut oil. Every product is supplied with empty tea/herb bags; however, users also vape the herbs for alternative accelerated bioavailability in countries that allow this type of consumption. Our hemp flowers are sourced from licensed industrial hemp farms in Europe that cultivate legally at <0.2% THC. Hemp flower is sold solely for educational, novelty, and souvenir purposes only & is not officially intended to be heated or consumed. An empty tea bag is supplied.
+How to Use
 
-Hemp flower is produced & packaged in such a form that THC cannot be recovered by readily applicable means or in a yield that constitutes a health risk . There is less than 1mg THC per finished packaged product of hemp flower to meet the criteria of an ‘exempted product’ by  definition of Regulation 2 of the MDR 2001 .  Unlike medical marijuana,  hemp does not contain the psychoactive properties of THC . Additionally, scientific research has documented that CBD is anti-psychoactive.
+• Take  one softgel 30-60 minutes before bedtime with a glass of water.
 
-Clever Botanic's range of CBD Hemp Flower for the UK and Ireland is a full-spectrum plant flower that contains natural essential fatty acids, protein, vitamins, minerals, terpenes, aromatic molecules and CBD. Our Legal CBD flowers are derived from the highest quality hemp strains. They are bred specially to yield high CBD and low THC content and are legal in the EU.
+• For best results, use consistently as part of your nightly routine.
 
-BIG SALE
+• Adjust dosage as needed, but do not exceed the recommended amount.
 
-New Indoor 5g ONLY £48 or less (after discount)
-New Indoor 5g ONLY £32 or less (after discount)
-Free surprise samples with every order
+Works best when combined with a relaxing nighttime routine—limit screen time, create a dark, cool sleep environment, and maintain a consistent bedtime.
 
-This strain is distinguished by its chunky, dense flowers, which show a synthesis of India and Sativa bud structures: although tightly packed, the buds are more tapered and comical than round. Depending on how they're cured, buds have a greenish tint with a hint of yellow. Rust-coloured pistils, meant for the flowers to catch pollen from other male cannabis plants, stand out against the leaves. Amnesia Haze possesses many of the great qualities that characterise both Indica and Sativa varieties, although users may lean more towards the thoughtful end of the spectrum. The effect comes up almost immediately, without any associated THC-related impacts. Users may feel an improvement in mood as well as energy to accomplish tasks.
+Ingredients
 
-10 g - ONLY £88   for the Royal Indoor (after discount)
-10 g - ONLY £60   for the Royal Greenhouse (after discount)
-Free sample with every order
+•
+Broad-Spectrum CBD
 
-(Biodegradable Packaging for all Shipping)
+•
+Melatonin
 
-Abbr.
-Substance
-Result
-Unit
-M.U.*
+•
+MCT Oil (for enhanced absorption)
 
-Sa-we
-Sample weight
-2.061
+•
+Gelatin (softgel capsule)
 
-g
+Who Can Benefit?
 
--
+✔ Those struggling with insomnia or irregular sleep patterns
+✔ Individuals dealing with stress or anxiety-related sleep issues
+✔ Anyone looking for a natural, non-habit-forming sleep aid
 
-T-CBD
-Total Cannabidiol (CBD + CBDA)
-27.71
+Order Now & Experience the Difference
 
-w/w %
-1.386
-
-CBD
-Cannabidiol
-24.79
-
-w/w %
-1.240
-
-CBDA
-Cannabidiolic acid
-3.33
-
-w/w %
-0.166
-
-T-THC
-Total Tetrahydrocannabinol(THC + THCA)
-0.10
-
-w/w %
-0.005
-
-D9THC
-D9- Tetrahydrocannabinol
-0.03
-
-w/w %
-0.005
-
-THCA
-Tetrahydrocannabinolic acid
-0.08
-w/w %
-0.005
-
-D8THC
-D8- Tetrahydrocannabinol
-ND**
-w/w %
--
-
-T-CBG
-Total Cannabigerol(CBD + CBGA)
-ND**
-w/w %
--
-
-CBG
-Cannabigerol
-ND**
-w/w %
--
-
-CBGA
-Cannabigerolic acid
-ND**
-w/w %
--
-
-CBN
-Cannabinol
-ND**
-w/w %
--
-
-CBC
-Cannabichromene
-0.03
-w/w %
-0.005
-
-THCV
-Tetrahydrocannabivarin
-ND**
-w/w %
--
-
-CBDV
-Cannabidivarin
-0.03
-w/w %
-0.005
-
-CBDVA
-Cannabidivarinic Acid
-0.02
-
-w/w %
-
-0.005
-
-Aroma: Earthy, mellow juniper and elderflower.
-Flavours: Earthy flavours of lemon and citrus.
-Type: Historically, it has been dominant in Sativa. However, testers claim it is a 50/50 hybrid.
-Trim: Assorted medium to dense buds, slightly sticky.
-Origin:   The strain's genetics  can be traced back to a number of sources, but most prominently, this  sativa is derived from South Asian and Jamaican landrace strains and cross-bred with Thai, Hawaiian, Jamaican, and Cambodian sativa .
-Effect: The effects are difficult to assess but powerful nonetheless. Historically, this was known as a powerful strain, and one can easily overindulge because it is smooth and tasty. Please note that if you are purchasing it for personal use in countries where it is legal, consult your doctor before use .
-Major Terpenes: Beta-Caryophyllene, Beta-Myrcene, D-Limonene
-Unique Terpenes: Terpinolene, Guaiol
-
-This product is produced indoors and hemp-derived, non-psycho toxic, THC-free* & EIHA EU-certified strains. The packaging is done under a nitrogen-only glovebox to minimise the oxygenation effects and to ensure the sealed bag does not have excess vapour and high oxygen content.
-
-Clever Botanics in the "UK" sources the flowers from ethical, expertly produced growers with necessary government licenses in Italy and Switzerland.
-
-20 g - ONLY £152   Royal indoor ( after discount)
-20 g - ONLY £104 Greenhouse Royal (after discount)
-Free surprise samples with every order
-
-Our hemp flower souvenirs are named after popular cannabis strains with similar terpene profiles to carmagnole industrial hemp. They are selected carefully to ensure extremely low THC levels in strains. Therefore, they do not fully resemble the original strain the name suggests. Legally, we must state that these products are not intended for smoking, and the preferred method of consumption is like any other herbal tea. This product is  NOT FOR RECREATION and will NOT provide you with a hallucinogenic experience . Please note that you are indeed wasting your money if your aim is recreational and a "high" experience. Additionally, due to legal requirements, we are unable to sell more than 20g of this product to any individual purchaser.
-
-Wholesale Enquiries   (sales@CleverBotanics)
-The grower indicated the next batch is in the new year.
-
-Please refer to the Laboratory Report for the product by   clicking here .
-
-For quantity purchases, please apply for our 'Wholesale Account' by   Clicking here .22:["$","$L1e","3128633327716",{"product":{"id":"3128633327716","handle":"amnesia-by-eden-aromata-hemp-flowers-14-cbd","title":"'Royal  Amnesia Haze & Greenhouse version Super high CBD Flowers +28/21% CBD+CBDA from £5.20 after discount","description":"$25","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Amnesia-Haze1_1_02fe32aa-50fa-4c2d-921d-e4c0512fb102.jpg?v=1756402211","alt":"'Royal  Amnesia Haze & Greenhouse version Super high CBD Flowers +28/21% CBD+CBDA from £5.20 after discount","price":{"amount":"9.00","currencyCode":"GBP"},"tags":["21% CBD","28% CBD","Amnesia","Amnesia Haze","Citrus Aroma","Eden Aromata","Greenhouse Grown","outlet","Royal Indoor","Sale","Sativa Dominant","Uplifting Effect"],"variants":[{"id":"40177104388214","cartId":"40177104388214","title":"Royal Amnesia Haze - 1g","available":true,"price":{"amount":"12.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 1g"}]},{"id":"40177104420982","cartId":"40177104420982","title":"Royal Amnesia Haze - 2g","available":true,"price":{"amount":"25.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 2g"}]},{"id":"40177104453750","cartId":"40177104453750","title":"Royal Amnesia Haze - 3.5g","available":true,"price":{"amount":"45.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 3.5g"}]},{"id":"40177104486518","cartId":"40177104486518","title":"Royal Amnesia Haze - 5g","available":true,"price":{"amount":"60.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 5g"}]},{"id":"40177104519286","cartId":"40177104519286","title":"Royal  Amnesia Haze - 10g","available":true,"price":{"amount":"110.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal  Amnesia Haze - 10g"}]},{"id":"40177104552054","cartId":"40177104552054","title":"Royal Amnesia Haze - 20g","available":true,"price":{"amount":"200.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 20g"}]},{"id":"40572539437174","cartId":"40572539437174","title":"Royal Amnesia Haze - 25g with free 6% Edenaromata  oil","available":true,"price":{"amount":"230.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze - 25g with free 6% Edenaromata  oil"}]},{"id":"41656964022390","cartId":"41656964022390","title":"Royal Amnesia Haze GH - 1g","available":true,"price":{"amount":"9.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 1g"}]},{"id":"41656968872054","cartId":"41656968872054","title":"Royal Amnesia Haze GH - 2g","available":true,"price":{"amount":"17.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 2g"}]},{"id":"41656965234806","cartId":"41656965234806","title":"Royal Amnesia Haze GH - 3.5g","available":true,"price":{"amount":"28.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 3.5g"}]},{"id":"41656970641526","cartId":"41656970641526","title":"Royal Amnesia Haze GH - 5g","available":true,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 5g"}]},{"id":"41656972116086","cartId":"41656972116086","title":"Royal Amnesia Haze GH - 10g","available":true,"price":{"amount":"75.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 10g"}]},{"id":"41656973131894","cartId":"41656973131894","title":"Royal Amnesia Haze GH - 20g","available":true,"price":{"amount":"130.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 20g"}]},{"id":"41656973918326","cartId":"41656973918326","title":"Royal Amnesia Haze GH - 25g","available":true,"price":{"amount":"160.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Royal Amnesia Haze GH - 25g"}]}],"available":true,"collection":"cbd-flowers-herbs","collections":["all","cbd-flowers-herbs","outlet"],"url":"https://cleverbotanics.com/products/amnesia-by-eden-aromata-hemp-flowers-14-cbd"},"locale":"pt"}]
+Say goodbye to restless nights and wake up feeling recharged. Try our CBD Softgels with Melatonin today and take the first step towards better sleep!22:["$","$L1e","14937943638402",{"product":{"id":"14937943638402","handle":"cbd-softgels-with-melatonin-28-for-50-after-discount","title":"CBD SoftGels with 1 mg of Melatonin £28 for 50","description":"$25","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Softgels_with_Melatonin_1mg_50_Capsules.jpg?v=1772951303","alt":"CBD SoftGels with 1 mg of Melatonin £28 for 50","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","new","Sale"],"variants":[{"id":"55063956881794","cartId":"55063956881794","title":"Default Title","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-softgels-with-melatonin-28-for-50-after-discount"},"locale":"pt"}]

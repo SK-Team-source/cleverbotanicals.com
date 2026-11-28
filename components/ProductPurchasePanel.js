@@ -1,7 +1,7 @@
 'use client';
 
 import { Fragment, useState } from 'react';
-import { getCurrencyLocale, t } from '../lib/i18n';
+import { getCurrencyLocale, getShopifyLocale, t } from '../lib/i18n';
 import { getProductSpecs, getProductPrice, getVariantLabel, getVariantPrice } from '../lib/product-data';
 import { useBag } from './BagProvider';
 
@@ -123,6 +123,17 @@ export default function ProductPurchasePanel({
         </div>
       )}
 
+      <p className="small-muted">
+        {({
+          en: 'Hemp flower and THC rules vary by country. Check your local laws before ordering.',
+          fr: 'Les règles relatives au chanvre et au THC varient selon le pays. Vérifiez la réglementation locale avant de commander.',
+          de: 'Vorschriften für Hanfblüten und THC unterscheiden sich je nach Land. Prüfen Sie die örtlichen Regeln vor der Bestellung.',
+          es: 'Las normas sobre flores de cáñamo y THC varían según el país. Consulta la normativa local antes de pedir.',
+          pt: 'As regras sobre flores de cânhamo e THC variam consoante o país. Consulte a legislação local antes de encomendar.',
+          pl: 'Przepisy dotyczące kwiatów konopi i THC różnią się w poszczególnych krajach. Sprawdź lokalne zasady przed złożeniem zamówienia.',
+        })[locale]}
+      </p>
+
       <button
         type="button"
         className="btn btn-dark detail-add-button"
@@ -133,7 +144,12 @@ export default function ProductPurchasePanel({
       </button>
       {!selectedVariant && <p className="small-muted">{d.bagVariantUnavailable}</p>}
       {selectedVariant?.available === false && <p className="small-muted">{d.unavailable}</p>}
-      <a className="detail-shopify-link" href={product.url} target="_blank" rel="noopener noreferrer">
+      <a
+        className="detail-shopify-link"
+        href={`${product.url}?locale=${encodeURIComponent(getShopifyLocale(locale))}`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         {d.purchase} ↗
       </a>
       <p className="small-muted">{d.variantNotice}</p>

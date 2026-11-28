@@ -37,12 +37,23 @@ export default function Footer({ locale }) {
             >
               {d.privacyPolicy} ↗
             </a>
-            <p className="footer-legal">{d.footerNotice}</p>
+            <Link href={`/${locale}/legal`}>{d.legal || 'Legal / Imprint'}</Link>
+            <a href="mailto:sales@cleverbotanics.com">sales@cleverbotanics.com</a>
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Clever Botanics</span>
-          <span>{d.footerAgeNotice}</span>
+          <div className="footer-bottom-cell">
+            <span className="footer-bottom-label">Company</span>
+            <span>The Greensome Ltd · No. 11743419</span>
+          </div>
+          <div className="footer-bottom-cell">
+            <span className="footer-bottom-label">Registered office</span>
+            <span>41 Brushfield Way, Knaphill, Woking, Surrey, GU21 2TQ, United Kingdom</span>
+          </div>
+          <div className="footer-bottom-cell footer-bottom-notes">
+            <span>© {new Date().getFullYear()} Clever Botanics</span>
+            <span>{d.footerNotice} {d.footerAgeNotice}</span>
+          </div>
         </div>
       </div>
     </footer>

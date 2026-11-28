@@ -4,6 +4,7 @@ import Footer from '../../components/Footer';
 import Header from '../../components/Header';
 import StorefrontEffects from '../../components/StorefrontEffects';
 import StorefrontOverlays from '../../components/StorefrontOverlays';
+import CookieConsent from '../../components/CookieConsent';
 import { locales } from '../../lib/i18n';
 
 export function generateStaticParams() {
@@ -21,6 +22,7 @@ export default async function LocaleLayout({ children, params }) {
         <main>{children}</main>
         <Footer locale={locale} />
         <StorefrontOverlays locale={locale} />
+        <CookieConsent locale={locale} />
       </BagProvider>
     </StorefrontEffects>
   );

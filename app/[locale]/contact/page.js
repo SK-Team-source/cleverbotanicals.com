@@ -2,7 +2,15 @@ import { t } from '../../../lib/i18n';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
-  return { title: t(locale).contact };
+  const d = t(locale);
+  return {
+    title: d.contact,
+    description: d.contactDescription,
+    alternates: {
+      canonical: `https://cleverbotanicals.com/${locale}/contact`,
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/contact`])),
+    },
+  };
 }
 
 export default async function Contact({ params }) {
@@ -23,7 +31,11 @@ export default async function Contact({ params }) {
         >
           {d.contactStore} ↗
         </a>
-        <p className="small-muted">{d.contactLinkNotice}</p>
+        <p>
+          <a className="text-link" href="mailto:sales@cleverbotanics.com">
+            sales@cleverbotanics.com
+          </a>
+        </p>
       </div>
     </section>
   );

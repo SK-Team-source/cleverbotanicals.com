@@ -3,6 +3,21 @@ import ProductBrowser from '../../../../components/ProductBrowser';
 import {collections,getProducts} from '../../../../lib/shopify';
 import {getCollectionText,t} from '../../../../lib/i18n';
 
+export async function generateMetadata({params}) {
+ const {locale,handle}=await params;
+ const d=t(locale);
+ const col=collections.find(c=>c.handle===handle);
+ const copy=col?getCollectionText(locale,handle,col):null;
+ return {
+  title:copy?.title||d.all,
+  description:copy?.description||d.collectionIntro,
+  alternates:{
+   canonical:`https://cleverbotanicals.com/${locale}/collections/${handle}`,
+   languages:Object.fromEntries(['en','fr','de','es','pt','pl'].map(language=>[language,`https://cleverbotanicals.com/${language}/collections/${handle}`]))
+  }
+ };
+}
+
 export default async function Collection({params}) {
   const {locale,handle}=await params;
   const col=collections.find(c=>c.handle===handle);

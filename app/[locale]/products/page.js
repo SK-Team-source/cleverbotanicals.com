@@ -4,7 +4,15 @@ import { t } from '../../../lib/i18n';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
-  return { title: t(locale).all };
+  const d = t(locale);
+  return {
+    title: d.all,
+    description: d.browseCount(0).replace('0 ', ''),
+    alternates: {
+      canonical: `https://cleverbotanicals.com/${locale}/products`,
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/products`])),
+    },
+  };
 }
 
 export default async function Products({ params }) {

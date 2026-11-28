@@ -2,7 +2,15 @@ import { t } from '../../../lib/i18n';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
-  return { title: t(locale).about };
+  const d = t(locale);
+  return {
+    title: d.aboutTitle,
+    description: d.aboutParagraph1,
+    alternates: {
+      canonical: `https://cleverbotanicals.com/${locale}/about`,
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/about`])),
+    },
+  };
 }
 
 export default async function About({ params }) {

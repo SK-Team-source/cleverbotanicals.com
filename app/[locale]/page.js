@@ -5,6 +5,19 @@ import { getProductPrice } from '../../lib/product-data';
 import ProductCard from '../../components/ProductCard';
 import HeroCarousel from '../../components/HeroCarousel';
 
+export async function generateMetadata({ params }) {
+  const { locale } = await params;
+  const d = t(locale);
+  return {
+    title: d.collectionHeading,
+    description: d.collectionIntro,
+    alternates: {
+      canonical: `https://cleverbotanicals.com/${locale}`,
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}`])),
+    },
+  };
+}
+
 export default async function Home({ params }) {
   const { locale } = await params;
   const d = t(locale);

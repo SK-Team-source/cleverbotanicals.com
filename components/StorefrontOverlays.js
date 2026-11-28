@@ -4,10 +4,10 @@ import { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useBag } from './BagProvider';
 import { getProductSpecs, getVariantLabel, getVariantPrice } from '../lib/product-data';
-import { getCurrencyLocale, t } from '../lib/i18n';
+import { getCurrencyLocale, getShopifyLocale, t } from '../lib/i18n';
 
 const SHOPIFY_STORE = 'https://cleverbotanics.com';
-const FREE_SHIPPING_THRESHOLD = 75;
+const FREE_SHIPPING_THRESHOLD = Number(process.env.NEXT_PUBLIC_SHOPIFY_FREE_SHIPPING_THRESHOLD || 75);
 
 function formatPrice(amount, currencyCode, locale) {
   return new Intl.NumberFormat(getCurrencyLocale(locale), {
@@ -106,7 +106,7 @@ export default function StorefrontOverlays({ locale }) {
   const shippingProgress = Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100);
   const cartItems = items.map((item) => `${item.variantId}:${item.quantity}`).join(',');
   const cartPath = `/cart/${cartItems}`;
-  const checkoutUrl = `${SHOPIFY_STORE}${cartPath}`;
+  const checkoutUrl = `${SHOPIFY_STORE}${cartPath}?locale=${encodeURIComponent(getShopifyLocale(locale))}`;
   const variantOptions = quickViewProduct?.variants || [];
   const selectedPrice = getVariantPrice(selectedVariant);
   const quickSpecs = quickViewProduct ? getProductSpecs(quickViewProduct.tags) : {};

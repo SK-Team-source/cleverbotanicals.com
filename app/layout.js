@@ -3,6 +3,9 @@ import './storefront.css';
 
 export const metadata = {
   metadataBase: new URL('https://cleverbotanicals.com'),
+  robots: process.env.VERCEL_ENV && process.env.VERCEL_ENV !== 'production'
+    ? { index: false, follow: false }
+    : { index: true, follow: true },
   title: {
     default: 'Clever Botanics | Botanical Discovery',
     template: '%s | Clever Botanics',
