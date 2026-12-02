@@ -12,6 +12,10 @@ export default function StorefrontEffects({ children, locale }) {
   const pathname = usePathname();
 
   useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
+  useEffect(() => {
     const shell = shellRef.current;
     if (!shell) return undefined;
 
@@ -30,7 +34,7 @@ export default function StorefrontEffects({ children, locale }) {
         }
 
         const revealTargets = shell.querySelectorAll(
-          '.section-heading, .page-intro, .collection-intro, .detail-grid, .prose, .trust-point, .category-card, .story-grid > *, .review-strip-inner > *, .related-products',
+          '.section-heading, .page-intro, .collection-intro, .detail-grid, .prose, .trust-point, .story-grid > *, .review-strip-inner > *, .related-products',
         );
         revealTargets.forEach((element) => {
           gsap.fromTo(
@@ -48,6 +52,28 @@ export default function StorefrontEffects({ children, locale }) {
               },
             },
           );
+        });
+
+        shell.querySelectorAll('.category-grid').forEach((grid) => {
+          const cards = grid.querySelectorAll('.category-card');
+          if (!cards.length) return;
+
+          gsap.set(cards, { autoAlpha: 0, y: 24 });
+          ScrollTrigger.batch(cards, {
+            start: 'top 92%',
+            once: true,
+            onEnter: (visibleCards) => {
+              const tween = gsap.to(visibleCards, {
+                autoAlpha: 1,
+                y: 0,
+                duration: 0.65,
+                ease: 'power2.out',
+                stagger: 0.12,
+                onComplete: () => revealTweens.delete(tween),
+              });
+              revealTweens.add(tween);
+            },
+          });
         });
 
         shell.querySelectorAll('.product-grid').forEach((grid) => {

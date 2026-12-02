@@ -2,10 +2,21 @@ import Link from 'next/link';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
+  const legalCopy = {
+    en: ['Legal & company details', 'Legal entity, registered address and contact information.'],
+    fr: ['Mentions legales', 'Entité juridique, adresse du siège social et coordonnées.'],
+    de: ['Impressum', 'Rechtsträger, Anschrift und Kontaktdaten.'],
+    es: ['Información legal', 'Entidad jurídica, dirección registrada y datos de contacto.'],
+    pt: ['Informação legal', 'Entidade jurídica, morada registada e contactos.'],
+    pl: ['Informacje prawne', 'Podmiot prawny, adres siedziby i dane kontaktowe.'],
+  }[locale] || ['Legal & company details', 'Legal entity, registered address and contact information.'];
   return {
-    title: locale === 'de' ? 'Impressum' : 'Legal & company details',
-    description: 'Legal entity, registered address and contact information.',
-    alternates: { canonical: `https://cleverbotanicals.com/${locale}/legal` },
+    title: legalCopy[0],
+    description: legalCopy[1],
+    alternates: {
+      canonical: `https://cleverbotanicals.com/${locale}/legal`,
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/legal`])),
+    },
   };
 }
 

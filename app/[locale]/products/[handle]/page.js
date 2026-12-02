@@ -42,9 +42,18 @@ function splitDescription(description, wordLimit) {
 export async function generateMetadata({ params }) {
   const { locale, handle } = await params;
   const product = await getProduct(handle);
+  const d = t(locale);
+  const descriptions = {
+    en: 'Product details, specifications and purchase options from Clever Botanics.',
+    fr: 'Informations produit, spécifications et options d’achat Clever Botanics.',
+    de: 'Produktdetails, Spezifikationen und Kaufoptionen von Clever Botanics.',
+    es: 'Detalles del producto, especificaciones y opciones de compra de Clever Botanics.',
+    pt: 'Detalhes do produto, especificações e opções de compra da Clever Botanics.',
+    pl: 'Informacje o produkcie, specyfikacje i opcje zakupowe Clever Botanics.',
+  };
   return {
-    title: product?.title || 'Product',
-    description: product?.description || 'Clever Botanics product',
+    title: product?.title ? `${product.title} | Clever Botanics` : d.productLabel,
+    description: descriptions[locale] || descriptions.en,
     alternates: {
       canonical: `https://cleverbotanicals.com/${locale}/products/${handle}`,
       languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/products/${handle}`])),

@@ -23,30 +23,38 @@ export default async function Collection({params}) {
   const col=collections.find(c=>c.handle===handle);
   if(!col)notFound();
   const d=t(locale);
+  const isMostPopular = handle === 'most-popular';
   const collectionText=getCollectionText(locale,handle,col);
   const all=await getProducts();
   const products=handle==='all'?all:all.filter(p=>(p.collections||[p.collection]).includes(handle));
 
   return (
-    <section className="section page-section collection-page">
+    <section className={`section page-section collection-page${isMostPopular ? ' collection-page-most-popular' : ''}`}>
       <div className="container">
-        <div className={`collection-intro ${handle === 'most-popular' ? 'collection-intro-most-popular' : ''}`}>
+        <div className={`collection-intro ${isMostPopular ? 'collection-intro-most-popular' : ''}`}>
           {col.image && (
             <div className="collection-intro-media img-fallback-slot">
               <img
-                src={col.image}
+                src={isMostPopular ? '/most-popular-hero.jpg' : col.image}
                 alt=""
                 className="collection-intro-image"
               />
             </div>
           )}
           <div className="collection-intro-copy">
-            <span className="eyebrow">{d.collectionLabel}</span>
+            {!isMostPopular && <span className="eyebrow">{d.collectionLabel}</span>}
             <h1>{collectionText.title}</h1>
             <p>{collectionText.description}</p>
+            {isMostPopular && (
+              <a className="btn btn-dark" href="#collection-products">
+                {d.browse} <span aria-hidden="true">↓</span>
+              </a>
+            )}
           </div>
         </div>
-        <ProductBrowser products={products} locale={locale}/>
+        <div id={isMostPopular ? 'collection-products' : undefined}>
+          <ProductBrowser products={products} locale={locale}/>
+        </div>
         <p className="notice">
           {d.collectionNotice}{' '}
           <a href={`https://cleverbotanics.com/collections/${handle}`} target="_blank" rel="noopener noreferrer">
