@@ -1,4 +1,5 @@
 import { t } from '../../../lib/i18n';
+import { siteUrl } from '../../../lib/site-url';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -7,8 +8,8 @@ export async function generateMetadata({ params }) {
     title: d.aboutTitle,
     description: d.aboutParagraph1,
     alternates: {
-      canonical: `https://cleverbotanicals.com/${locale}/about`,
-      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/about`])),
+      canonical: siteUrl(`/${locale}/about`),
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, siteUrl(`/${language}/about`)])),
     },
   };
 }

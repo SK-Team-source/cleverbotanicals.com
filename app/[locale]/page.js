@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { getProducts, collections } from '../../lib/shopify';
 import { getCurrencyLocale, t } from '../../lib/i18n';
 import { getProductPrice } from '../../lib/product-data';
+import { siteUrl } from '../../lib/site-url';
 import ProductCard from '../../components/ProductCard';
 import HeroCarousel from '../../components/HeroCarousel';
 
@@ -12,8 +13,8 @@ export async function generateMetadata({ params }) {
     title: d.collectionHeading,
     description: d.collectionIntro,
     alternates: {
-      canonical: `https://cleverbotanicals.com/${locale}`,
-      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}`])),
+      canonical: siteUrl(`/${locale}`),
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, siteUrl(`/${language}`)])),
     },
   };
 }
@@ -27,7 +28,7 @@ export default async function Home({ params }) {
   const heroImageSources = [
     '/autumn-lakeside-banner.png',
     collections.find((collection) => collection.handle === 'oil-concentrates').image,
-    collections.find((collection) => collection.handle === 'cbd-flowers-herbs').image,
+    collections.find((collection) => collection.handle === 'wellness').image,
   ];
   const heroSlides = d.heroSlides.map((copy, index) => ({
     ...copy,

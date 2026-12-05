@@ -1,11 +1,12 @@
 import './globals.css';
 import './storefront.css';
+import { SITE_URL } from '../lib/site-url';
 
 export const metadata = {
-  metadataBase: new URL('https://cleverbotanicals.com'),
-  robots: process.env.VERCEL_ENV && process.env.VERCEL_ENV !== 'production'
-    ? { index: false, follow: false }
-    : { index: true, follow: true },
+  metadataBase: new URL(SITE_URL),
+  robots: process.env.VERCEL_ENV === 'production'
+    ? { index: true, follow: true }
+    : { index: false, follow: false },
   title: {
     default: 'Clever Botanics | Botanical Discovery',
     template: '%s | Clever Botanics',

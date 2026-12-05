@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:I[9766,[],""]
 3:I[8924,[],""]
-4:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],""]
+4:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-e066b50b5867701d.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],""]
 7:I[4431,[],"OutletBoundary"]
 9:I[5278,[],"AsyncMetadataOutlet"]
 b:I[4431,[],"ViewportBoundary"]
@@ -9,60 +9,45 @@ d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[7150,[],""]
 :HL["/_next/static/css/b6979a417cbf4eaf.css","style"]
-0:{"P":null,"b":"XDSAT2-hd6W3MQzSFWj7I","p":"","c":["","en"],"i":false,"f":[[["",{"children":[["locale","en","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","en","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
-12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"BagProvider"]
-13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
-14:I[6979,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
-15:I[1602,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-12c0adba6aafccbf.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
+0:{"P":null,"b":"9-P0TUGX2FLivvUSHCQLP","p":"","c":["","en"],"i":false,"f":[[["",{"children":[["locale","en","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","en","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
+12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"BagProvider"]
+13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
+14:I[6979,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
+15:I[1602,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
 5:["$","$L11",null,{"locale":"en","children":["$","$L12",null,{"locale":"en","children":[["$","$L13",null,{"locale":"en"}],["$","main",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L4",null,{"href":"/en","className":"footer-logo","children":["$","img",null,{"className":"footer-brand-logo","src":"/clever-botanics-footer-logo.webp","alt":"Clever Botanics"}]}],["$","p",null,{"children":"Thoughtfully selected botanical products. Explore here, purchase securely at Clever Botanics."}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Explore"}],["$","$L4",null,{"href":"/en/products","children":"All products"}],["$","$L4",null,{"href":"/en/collections/most-popular","children":"Most popular"}],["$","$L4",null,{"href":"/en/about","children":"Our story"}],["$","$L4",null,{"href":"/en/contact","children":"Contact"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Store"}],["$","a",null,{"href":"https://cleverbotanics.com/","target":"_blank","rel":"noopener noreferrer","children":["Clever Botanics Shopify"," ↗"]}],["$","a",null,{"href":"https://cleverbotanics.com/policies/privacy-policy","target":"_blank","rel":"noopener noreferrer","children":["Shopify privacy policy"," ↗"]}],["$","$L4",null,{"href":"/en/legal","children":"Legal / Imprint"}],["$","a",null,{"href":"mailto:sales@cleverbotanics.com","children":"sales@cleverbotanics.com"}]]}]]}],["$","div",null,{"className":"footer-bottom","children":[["$","div",null,{"className":"footer-bottom-cell","children":[["$","span",null,{"className":"footer-bottom-label","children":"Company"}],["$","span",null,{"children":"The Greensome Ltd · No. 11743419"}]]}],["$","div",null,{"className":"footer-bottom-cell","children":[["$","span",null,{"className":"footer-bottom-label","children":"Registered office"}],["$","span",null,{"children":"41 Brushfield Way, Knaphill, Woking, Surrey, GU21 2TQ, United Kingdom"}]]}],["$","div",null,{"className":"footer-bottom-cell footer-bottom-notes","children":[["$","span",null,{"children":["© ",2026," Clever Botanics"]}],["$","span",null,{"children":["Product information only. No medical claims are made. Please check eligibility and restrictions on Shopify."," ","18+ only · Where listed, THC is under 0.2%; check each product on Shopify."]}]]}]]}]]}]}],["$","$L14",null,{"locale":"en"}],["$","$L15",null,{"locale":"en"}]]}]}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
 16:I[622,[],"IconMark"]
-a:{"metadata":[["$","title","0",{"children":"Explore our collections | Clever Botanics"}],["$","meta","1",{"name":"description","content":"From hemp flowers to daily essentials, find the range that feels right for you."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://cleverbotanicals.com/en"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://cleverbotanicals.com/en"}],["$","link","5",{"rel":"alternate","hrefLang":"fr","href":"https://cleverbotanicals.com/fr"}],["$","link","6",{"rel":"alternate","hrefLang":"de","href":"https://cleverbotanicals.com/de"}],["$","link","7",{"rel":"alternate","hrefLang":"es","href":"https://cleverbotanicals.com/es"}],["$","link","8",{"rel":"alternate","hrefLang":"pt","href":"https://cleverbotanicals.com/pt"}],["$","link","9",{"rel":"alternate","hrefLang":"pl","href":"https://cleverbotanicals.com/pl"}],["$","link","10",{"rel":"icon","href":"/icon.svg?885a96771f1c3fda","type":"image/svg+xml","sizes":"any"}],["$","$L16","11",{}]],"error":null,"digest":"$undefined"}
+a:{"metadata":[["$","title","0",{"children":"Explore our collections | Clever Botanics"}],["$","meta","1",{"name":"description","content":"From hemp flowers to daily essentials, find the range that feels right for you."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://cleverbotanicals.com/en"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://cleverbotanicals.com/en"}],["$","link","5",{"rel":"alternate","hrefLang":"fr","href":"https://cleverbotanicals.com/fr"}],["$","link","6",{"rel":"alternate","hrefLang":"de","href":"https://cleverbotanicals.com/de"}],["$","link","7",{"rel":"alternate","hrefLang":"es","href":"https://cleverbotanicals.com/es"}],["$","link","8",{"rel":"alternate","hrefLang":"pt","href":"https://cleverbotanicals.com/pt"}],["$","link","9",{"rel":"alternate","hrefLang":"pl","href":"https://cleverbotanicals.com/pl"}],["$","link","10",{"rel":"icon","href":"/icon.svg?885a96771f1c3fda","type":"image/svg+xml","sizes":"any"}],["$","$L16","11",{}]],"error":null,"digest":"$undefined"}
 f:"$a:metadata"
-17:I[2704,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
-6:[["$","$L17",null,{"slides":[{"badge":"Thoughtfully selected botanicals","title":"Feel good,","titleEm":"naturally.","description":"Discover carefully selected CBD, hemp and botanical favourites from trusted suppliers — thoughtfully chosen for everyday rituals.","src":"/autumn-lakeside-banner.png","alt":"Friends sharing an autumn moment by the lake"},{"badge":"Explore the Clever Botanics range","title":"Find a","titleEm":"new favourite.","description":"Browse botanical products and hemp essentials across our collections.","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"CBD oils and botanical products"},{"badge":"Shop the official Shopify catalogue","title":"Explore","titleEm":"with confidence.","description":"Review product details and choose your favourites, with checkout handled by the official Shopify store.","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"CBD hemp flowers and herbs"}],"primaryHref":"/en/products","primaryLabel":"Discover the collection","secondaryHref":"https://cleverbotanics.com/collections/most-popular","secondaryLabel":"Shop the original store","metrics":[{"value":22,"label":"Catalogue products"},{"value":4,"label":"Featured collections"},{"value":"Shopify","label":"Checkout by Shopify"}],"labels":{"carousel":"Featured botanical banners","metrics":"Catalogue details","previous":"Previous banner","next":"Next banner","showSlide":"Show banner"}}],["$","section",null,{"className":"trust-bar","aria-label":"Our commitments","children":["$","div",null,{"className":"container trust-bar-inner","children":[["$","div","Thoughtfully selected botanicals",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",1]}],["$","div",null,{"children":[["$","strong",null,{"children":"Thoughtfully selected botanicals"}],["$","span",null,{"children":"Explore products across our collections."}]]}]]}],["$","div","Trusted UK and European suppliers",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",2]}],["$","div",null,{"children":[["$","strong",null,{"children":"Trusted UK and European suppliers"}],["$","span",null,{"children":"Product details are provided on each listing."}]]}]]}],["$","div","Third-party lab reports",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",3]}],["$","div",null,{"children":[["$","strong",null,{"children":"Third-party lab reports"}],["$","span",null,{"children":"Check the original product listing for available reports."}]]}]]}],["$","div","Customer reviews",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",4]}],["$","div",null,{"children":[["$","strong",null,{"children":"Customer reviews"}],["$","span",null,{"children":"Read current feedback on Trustpilot."}]]}]]}]]}]}],["$","section",null,{"className":"section collection-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"FIND YOUR FAVOURITE"}],["$","h2",null,{"children":"Explore our collections"}]]}],["$","p",null,{"children":"From hemp flowers to daily essentials, find the range that feels right for you."}]]}],["$","div",null,{"className":"category-grid","children":[["$","$L4","oil-concentrates",{"className":"category-card category-oil-concentrates","href":"/en/collections/oil-concentrates","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",1," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"11 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Thoughtfully selected oils and concentrates"}],["$","h3",null,{"children":"CBD Oil & Concentrates"}],"$L18"]}]]}],"$L19","$L1a","$L1b"]}]]}]}],"$L1c","$L1d","$L1e"]
-1f:I[8535,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-12c0adba6aafccbf.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
+17:I[2704,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-e066b50b5867701d.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
+6:[["$","$L17",null,{"slides":[{"badge":"Thoughtfully selected botanicals","title":"Feel good,","titleEm":"naturally.","description":"Discover carefully selected CBD, hemp and botanical favourites from trusted suppliers — thoughtfully chosen for everyday rituals.","src":"/autumn-lakeside-banner.png","alt":"Friends sharing an autumn moment by the lake"},{"badge":"Explore the Clever Botanics range","title":"Find a","titleEm":"new favourite.","description":"Browse botanical products and hemp essentials across our collections.","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"CBD oils and botanical products"},{"badge":"Shop the official Shopify catalogue","title":"Explore","titleEm":"with confidence.","description":"Review product details and choose your favourites, with checkout handled by the official Shopify store.","src":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/greensome_tea.jpg?v=1657634401","alt":"Botanical wellness products"}],"primaryHref":"/en/products","primaryLabel":"Discover the collection","secondaryHref":"https://cleverbotanics.com/collections/most-popular","secondaryLabel":"Shop the original store","metrics":[{"value":22,"label":"Catalogue products"},{"value":3,"label":"Featured collections"},{"value":"Shopify","label":"Checkout by Shopify"}],"labels":{"carousel":"Featured botanical banners","metrics":"Catalogue details","previous":"Previous banner","next":"Next banner","showSlide":"Show banner"}}],["$","section",null,{"className":"trust-bar","aria-label":"Our commitments","children":["$","div",null,{"className":"container trust-bar-inner","children":[["$","div","Thoughtfully selected botanicals",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",1]}],["$","div",null,{"children":[["$","strong",null,{"children":"Thoughtfully selected botanicals"}],["$","span",null,{"children":"Explore products across our collections."}]]}]]}],["$","div","Trusted UK and European suppliers",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",2]}],["$","div",null,{"children":[["$","strong",null,{"children":"Trusted UK and European suppliers"}],["$","span",null,{"children":"Product details are provided on each listing."}]]}]]}],["$","div","Third-party lab reports",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",3]}],["$","div",null,{"children":[["$","strong",null,{"children":"Third-party lab reports"}],["$","span",null,{"children":"Check the original product listing for available reports."}]]}]]}],["$","div","Customer reviews",{"className":"trust-point","children":[["$","span",null,{"className":"trust-point-number","children":["0",4]}],["$","div",null,{"children":[["$","strong",null,{"children":"Customer reviews"}],["$","span",null,{"children":"Read current feedback on Trustpilot."}]]}]]}]]}]}],["$","section",null,{"className":"section collection-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"FIND YOUR FAVOURITE"}],["$","h2",null,{"children":"Explore our collections"}]]}],["$","p",null,{"children":"From hemp flowers to daily essentials, find the range that feels right for you."}]]}],["$","div",null,{"className":"category-grid","children":[["$","$L4","oil-concentrates",{"className":"category-card category-oil-concentrates","href":"/en/collections/oil-concentrates","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/products/DSC06254_400x.jpg?v=1605861710","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",1," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"11 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Thoughtfully selected oils and concentrates"}],["$","h3",null,{"children":"CBD Oil & Concentrates"}],"$L18"]}]]}],"$L19","$L1a"]}]]}]}],"$L1b","$L1c","$L1d"]
+1e:I[8535,["619","static/chunks/619-ba102abea3e3d0e4.js","765","static/chunks/765-e066b50b5867701d.js","465","static/chunks/app/%5Blocale%5D/page-7dab90ed466b30ce.js"],"default"]
 18:["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"From £3.99"}]]}]
-19:["$","$L4","cbd-flowers-herbs",{"className":"category-card category-cbd-flowers-herbs","href":"/en/collections/cbd-flowers-herbs","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/Cannatonic_CBD_Flower_High_Entourage_Effect1_400x.webp?v=1772960876","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",2," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"0 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Organic hemp flowers and herbs"}],["$","h3",null,{"children":"CBD Hemp Flowers"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],""]}]]}]]}]
-1a:["$","$L4","outlet",{"className":"category-card category-outlet","href":"/en/collections/outlet","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/25mg_CBD_Gummies_400x.jpg?v=1772950744","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",3," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"5 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Explore seasonal offers and special finds"}],["$","h3",null,{"children":"CBD Outlet & Specials"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"From £15.00"}]]}]]}]]}]
-1b:["$","$L4","wellness",{"className":"category-card category-wellness","href":"/en/collections/wellness","children":[["$","img",null,{"className":"category-card-image","src":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/greensome_tea.jpg?v=1657634401","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",4," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"10 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Everyday favourites from trusted suppliers"}],["$","h3",null,{"children":"Botanical Wellness"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"From £3.99"}]]}]]}]]}]
-20:Tefe,Creatine + CBD & CBG is an advanced performance formula designed to support strength, endurance, recovery, and mental clarity . This innovative blend combines 100% pure micronised creatine monohydrate with high-quality CBD and CBG isolates derived from hemp , creating a unique supplement suitable for athletes, fitness enthusiasts, and anyone seeking optimal physical and mental performance.
-
-Creatine is one of the most researched and trusted supplements in sports nutrition, widely known for supporting explosive strength, power output, and muscle recovery . When combined with cannabinoids such as CBD (Cannabidiol) and CBG (Cannabigerol) , this formula provides additional support for recovery, balance, and focus , making it ideal for both training and everyday wellness.
+19:["$","$L4","outlet",{"className":"category-card category-outlet","href":"/en/collections/outlet","children":[["$","img",null,{"className":"category-card-image","src":"https://cleverbotanics.com/cdn/shop/files/25mg_CBD_Gummies_400x.jpg?v=1772950744","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",2," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"5 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Explore seasonal offers and special finds"}],["$","h3",null,{"children":"CBD Outlet & Specials"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"From £15.00"}]]}]]}]]}]
+1a:["$","$L4","wellness",{"className":"category-card category-wellness","href":"/en/collections/wellness","children":[["$","img",null,{"className":"category-card-image","src":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/greensome_tea.jpg?v=1657634401","alt":"","loading":"lazy"}],["$","div",null,{"className":"category-card-top","children":[["$","span",null,{"className":"category-number","children":["0",3," · ","CLEVER BOTANICS / COLLECTION"]}],["$","span",null,{"className":"category-count-pill","children":"10 products"}]]}],["$","div",null,{"className":"category-card-content","children":[["$","p",null,{"children":"Everyday favourites from trusted suppliers"}],["$","h3",null,{"children":"Botanical Wellness"}],["$","div",null,{"className":"category-card-footer","children":[["$","span",null,{"className":"category-card-link","children":["Explore collection"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","span",null,{"className":"category-from-price","children":"From £3.99"}]]}]]}]]}]
+1f:T90c,This innovative blend combines 100% pure micronised creatine monohydrate with high-quality CBD and CBG isolates derived from hemp , creating a unique supplement suitable for athletes, fitness enthusiasts, and anyone seeking optimal physical and mental performance.
 
 The formula is unflavoured , making it easy to mix with water, smoothies, juice, coffee, or protein shakes without affecting taste.
 
 Advanced Performance Formula
 
-This carefully developed blend supports multiple aspects of performance:
-
 Physical Performance
-Creatine helps increase ATP production in muscles, which supports strength, endurance, and high-intensity training performance . This makes it particularly beneficial for weight training, HIIT workouts, sports training, and other physically demanding activities.
+This makes it particularly beneficial for weight training, HIIT workouts, sports training, and other physically demanding activities.
 
 Muscle Recovery
-CBD and CBG are naturally occurring cannabinoids found in hemp. They are widely studied for their ability to support recovery, muscle relaxation, and post-exercise balance .
+CBD and CBG are naturally occurring cannabinoids found in hemp.
 
-Mental Focus
-The combination of creatine and cannabinoids may also help support mental clarity, focus, and cognitive energy , making this supplement useful not only for athletes but also for individuals with demanding daily routines.
-
-Inflammation Support
-
-Key Benefits
-
-• Supports strength and power output
-• Helps improve muscle recovery after exercise
-• Supports mental focus and clarity
 • Contains CBD and CBG cannabinoids from hemp
 • 0.0% THC
 • Minimal processing for purity
 • Unflavoured formula – easy to mix with any drink
-• Suitable for daily performance support
 
 Active Ingredients Per Serving
 
-Serving size: 1 level teaspoon (approx. 3.5 g)
+Serving size: 1 level teaspoon (approx.
+3.5 g)
 
 Ingredient
 Amount
@@ -82,10 +67,12 @@ Nutritional Information
 Amount
 
 Serving Size
-1 level teaspoon (approx. 3.5 g)
+1 level teaspoon (approx.
+3.5 g)
 
 Servings per pouch
-Approx. 42
+Approx.
+42
 
 Total weight
 150 g
@@ -113,8 +100,6 @@ Quality & Manufacturing
 
 This product is manufactured with high-quality ingredients and minimal processing to ensure purity and consistency.
 
-The creatine used is micronised , allowing it to dissolve more easily in liquids and improving absorption.
-
 The cannabinoids used are pure isolates derived from hemp , ensuring precise dosing and THC under 0.2% formulation .
 
 Allergen Information
@@ -129,103 +114,75 @@ Keep out of reach of children.
 
 Not suitable for pregnant or breastfeeding women .
 
-Clever Botanics
-
-A trusted UK supplier of premium hemp and CBD products, committed to quality, transparency, and innovation in wellness and performance nutrition .1c:["$","section",null,{"className":"section section-cream product-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"A FEW OF OUR FAVOURITES"}],["$","h2",null,{"children":"Featured products"}]]}],["$","$L4",null,{"className":"text-link section-all-link","href":"/en/products","children":["All products"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],["$","div",null,{"className":"product-grid","children":[["$","$L1f","15301021008258",{"product":{"id":"15301021008258","handle":"neuro-energetic-daily-blend","title":"Creatine + CBD & CBG – Ultimate Performance Blend","description":"$20","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/holisticcoverageofourblend.webp?v=1774371699","alt":"Creatine + CBD & CBG – Ultimate Performance Blend","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["CBD for Athletes","CBG","Creatine","Eden Aromata","Inflammation Support","Muscle Recovery","Performance Blend","Post-Workout","Sports Nutrition"],"variants":[{"id":"56507135590786","cartId":"56507135590786","title":"Default Title","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"all","collections":["all"],"url":"https://cleverbotanics.com/products/neuro-energetic-daily-blend"},"locale":"en"}],"$L21","$L22","$L23"]}],false]}]}]
-1d:["$","section",null,{"className":"story-strip","children":["$","div",null,{"className":"container story-grid","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow light","children":"A MORE CONSIDERED CHOICE"}],["$","h2",null,{"children":["Good things grow from"," ",["$","em",null,{"children":"good choices."}]]}]]}],["$","div",null,{"children":[["$","p",null,{"children":"We bring together trusted botanical brands, clear product information and a thoughtful approach to quality — so you can explore with confidence."}],["$","$L4",null,{"className":"btn btn-light","href":"/en/about","children":["Get to know us"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
-1e:["$","section",null,{"className":"review-strip","children":["$","div",null,{"className":"container review-strip-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"A COMMUNITY THAT COMES BACK"}],["$","h2",null,{"children":"Trusted by thousands of happy customers."}]]}],["$","a",null,{"className":"review-link","href":"https://uk.trustpilot.com/review/cleverbotanics.com","target":"_blank","rel":"noopener noreferrer","children":[["$","span",null,{"className":"review-stars","aria-label":"Five stars","children":"★★★★★"}],["$","span",null,{"children":["Read our Trustpilot reviews"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
-24:Tda3,Discover the power of nature with our Imperial Organic Mushroom Powder Blend , a premium formulation designed to support your overall wellness naturally.
-
-This high-quality blend combines carefully selected organic mushrooms known for their beneficial properties. It is ideal for those looking to enhance their daily routine with a natural, plant-based supplement.
-
-Rich in nutrients and antioxidants, this mushroom powder supports immunity, promotes balance, and helps maintain energy levels throughout the day.
+Clever Botanics1b:["$","section",null,{"className":"section section-cream product-section","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"section-heading","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"A FEW OF OUR FAVOURITES"}],["$","h2",null,{"children":"Featured products"}]]}],["$","$L4",null,{"className":"text-link section-all-link","href":"/en/products","children":["All products"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],["$","div",null,{"className":"product-grid","children":[["$","$L1e","15301021008258",{"product":{"id":"15301021008258","handle":"neuro-energetic-daily-blend","title":"Creatine + CBD & CBG – Ultimate Performance Blend","description":"$1f","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/holisticcoverageofourblend.webp?v=1774371699","alt":"Creatine + CBD & CBG – Ultimate Performance Blend","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["CBD for Athletes","CBG","Creatine","Eden Aromata","Inflammation Support","Muscle Recovery","Performance Blend","Post-Workout","Sports Nutrition"],"variants":[{"id":"56507135590786","cartId":"56507135590786","title":"Default Title","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"all","collections":["all"],"url":"https://cleverbotanics.com/products/neuro-energetic-daily-blend"},"locale":"en"}],"$L20","$L21","$L22"]}],false]}]}]
+1c:["$","section",null,{"className":"story-strip","children":["$","div",null,{"className":"container story-grid","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow light","children":"A MORE CONSIDERED CHOICE"}],["$","h2",null,{"children":["Good things grow from"," ",["$","em",null,{"children":"good choices."}]]}]]}],["$","div",null,{"children":[["$","p",null,{"children":"We bring together trusted botanical brands, clear product information and a thoughtful approach to quality — so you can explore with confidence."}],["$","$L4",null,{"className":"btn btn-light","href":"/en/about","children":["Get to know us"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
+1d:["$","section",null,{"className":"review-strip","children":["$","div",null,{"className":"container review-strip-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"A COMMUNITY THAT COMES BACK"}],["$","h2",null,{"children":"Trusted by thousands of happy customers."}]]}],["$","a",null,{"className":"review-link","href":"https://uk.trustpilot.com/review/cleverbotanics.com","target":"_blank","rel":"noopener noreferrer","children":[["$","span",null,{"className":"review-stars","aria-label":"Five stars","children":"★★★★★"}],["$","span",null,{"children":["Read our Trustpilot reviews"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}]
+23:T4e9,This high-quality blend combines carefully selected organic mushrooms known for their beneficial properties.
 
 Perfect for mixing into your favorite drinks, smoothies, or recipes.
 
 60g   - ONLY £28 (after discount)
 
-This product is a unique blend of seven powerful medicinal mushrooms , carefully selected for their synergistic health benefits:
+•
 
 •
-Reishi : Known as the "mushroom of immortality," used for immune support and longevity.
 
 •
-Chaga : A powerful antioxidant and anti-inflammatory mushroom.
 
 •
-Shiitake : Rich in beta-glucans, supporting heart health and the immune system.
 
 •
-Maitake : Contains properties that may help regulate blood sugar and support overall health.
 
 •
-Lion's Mane : Renowned for cognitive benefits, including memory and focus enhancement.
 
 •
-Cordyceps : Known for increasing energy, endurance, and performance.
 
 •
-Tremella : High in antioxidants and often used for anti-aging and skin health.
-
-The Imperial Organic Mushroom Powder Blend offers a range of natural health advantages designed to support a holistic lifestyle. Here are the key benefits of incorporating this blend into your wellness routine:
 
 •
-Supports Immune System Function: Utilizing the bioactive compounds found in Reishi, Shiitake, and Maitake, this blend helps modulate and strengthen the body’s natural defenses.
 
 •
-Promotes Natural Energy and Vitality: Ingredients like Cordyceps are specifically chosen to help increase endurance and sustain energy levels without the crash of stimulants.
 
 •
-Rich in Antioxidants: Chaga and Tremella provide a high concentration of antioxidants that help neutralize free radicals and protect cells from oxidative stress.
-
-•
-Improves Overall Wellness: The synergistic effect of these seven mushrooms, combined with the anti-inflammatory properties of CBD, works to balance the body and promote a sense of well-being.
 
 •
 Easy to Mix into Daily Routine: With its mild, earthy flavor, the powder is a versatile addition to morning coffees, smoothies, yogurts, or even savory recipes.
 
-The Imperial Organic Mushroom Powder Blend is formulated with a precise CBD concentration, containing 500mg of CBD within every 500g of the mushroom mixture. This product is characterized by its exceptional purity, consisting of 100% pure ingredients with no additional fillers or additives.
+The Imperial Organic Mushroom Powder Blend is formulated with a precise CBD concentration, containing 500mg of CBD within every 500g of the mushroom mixture.
+This product is characterized by its exceptional purity, consisting of 100% pure ingredients with no additional fillers or additives.
 
-It adheres to strict standards and holds multiple certifications, being Certified Organic by the UK Soil Association and fully registered with the UK Vegan Society. Furthermore, the blend is guaranteed to be allergen-free, GMO-free, and non-irradiated. To ensure the highest level of consumer safety, the product undergoes rigorous quality testing to verify it is free from heavy metals and mycotoxins.
+It adheres to strict standards and holds multiple certifications, being Certified Organic by the UK Soil Association and fully registered with the UK Vegan Society.
+Furthermore, the blend is guaranteed to be allergen-free, GMO-free, and non-irradiated.
+To ensure the highest level of consumer safety, the product undergoes rigorous quality testing to verify it is free from heavy metals and mycotoxins.
 
-Order now and start feeling the difference in your overall health and well-being.
-
-CBD should not be used as a substitute for prescribed medications without consulting with a healthcare professional first. As always, maintaining a healthy lifestyle and working with your doctor to manage your blood pressure is key to achieving optimal health.21:["$","$L1f","6876838723702",{"product":{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$24","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},"locale":"en"}]
-25:Ta8e,Discover a delightful and delicious way to integrate the benefits of CBD into your daily routine with Blissful Botanicals CBD Fruit Gummies! Crafted with care and bursting with natural fruit flavor, these chewable make experiencing the potential wellness advantages of CBD a truly enjoyable experience. Each gummy is precisely infused with premium, broad-spectrum CBD, derived from organically grown hemp, ensuring you receive the calming effects without any THC.
-
-Key Features:
-
-•
-Premium Broad-Spectrum CBD: Each gummy contains a carefully measured dose of high-quality broad-spectrum CBD, offering the synergistic benefits of multiple cannabinoids and terpenes, without any detectable THC.
+CBD should not be used as a substitute for prescribed medications without consulting with a healthcare professional first.20:["$","$L1e","6876838723702",{"product":{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$23","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},"locale":"en"}]
+24:T484,Key Features:
 
 •
-Delicious Natural Fruit Flavours: Savour the taste of nature with our assorted fruit flavours (e.g., Strawberry, Orange, Raspberry, Lemon). We use natural fruit essences for an authentic and satisfying taste experience.
 
 •
-Easy & Convenient Dosing: No droppers, no measuring – just pop a gummy! Our precisely dosed gummies ensure consistent CBD intake, making it effortless to manage your wellness journey.
+Delicious Natural Fruit Flavours: Savour the taste of nature with our assorted fruit flavours (e.g., Strawberry, Orange, Raspberry, Lemon).
+We use natural fruit essences for an authentic and satisfying taste experience.
 
 •
-Vegan & Gluten-Free: Made with plant-based ingredients and free from gluten, our gummies cater to various dietary preferences, ensuring everyone can enjoy the benefits.
+Easy & Convenient Dosing: No droppers, no measuring – just pop a gummy!
+
+•
 
  NOW ON - 50 Gummies - ONLY £32 (after discount)
  with every order
 
-Potential Benefits:
-
 •
-Promote a Sense of Calm: Helps to quiet the mind and foster relaxation in the face of daily stressors.
-
-•
-Support Healthy Sleep: May contribute to a more restful and uninterrupted night's sleep.
-
-•
-Ease Everyday Tensions: Assists in soothing minor discomforts and promoting physical well-being.
 
 •
 
-Enhance Overall Balance: Supports the body's natural equilibrium for a feeling of harmony and well-being.
+•
 
-Directions for Use: Take 1-2 gummies daily, or as needed. Chew thoroughly before swallowing. Start with a lower dose and gradually increase until you find your optimal serving.
+•
+
+Directions for Use: Take 1-2 gummies daily, or as needed.
+Chew thoroughly before swallowing.
+Start with a lower dose and gradually increase until you find your optimal serving.
 
 Ingredients: Broad-Spectrum Hemp Extract (CBD), Organic Cane Sugar, Tapioca Syrup, Purified Water, Pectin, Citric Acid, Natural Fruit Flavors, Natural Colors (from fruit and vegetable juices), Malic Acid, Sodium Citrate.
 
@@ -235,64 +192,9 @@ Available Sizes:
 
 • 50-count
 
-Why Choose Blissful Botanicals ? At Blissful Botanicals, we believe in harnessing the power of nature to enhance your well-being. Our CBD Fruit Gummies are a testament to our commitment to quality, efficacy, and deliciousness. We ensure every batch meets the highest standards, so you can trust you're getting a product that truly works.
+Why Choose Blissful Botanicals ?
+Our CBD Fruit Gummies are a testament to our commitment to quality, efficacy, and deliciousness.
+We ensure every batch meets the highest standards, so you can trust you're getting a product that truly works.
 
-Experience the difference a little bliss can make. Add Blissful Botanicals CBD Fruit Gummies to your wellness routine today!22:["$","$L1f","15004004352386",{"product":{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"25mg CBD Fruit Gummies","description":"$25","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},"locale":"en"}]
-26:T9e3,Deep, Restorative Sleep Starts Here
-
-Fresh stock has arrived. In today’s fast-paced world, stress, anxiety, and irregular schedules can take a toll on your sleep quality. If you often find yourself tossing and turning at night, waking up groggy, or struggling to maintain a healthy sleep cycle, our  CBD Softgels with Melatonin offer the perfect solution.
-
-Formulated with high-quality CBD and melatonin , these softgels work together to promote relaxation , regulate your natural sleep-wake cycle , and enhance sleep quality all without the side effects of traditional sleep aids.
-
- NOW ON - 50 Softgels - ONLY £28 (after discount)
- with every order
-
-Why Choose CBD Softgels with Melatonin?
-
-✔ Enhanced Sleep Quality – Combines CBD’s calming effects with melatonin’s sleep-supporting properties for deeper, uninterrupted rest .
-
-✔  Fast & Long-Lasting Absorption – Softgel format ensures consistent and efficient absorption for extended benefits throughout the night.
-
-✔  Precise, Pre-Measured Dosage – No more guesswork—each softgel contains the perfect blend of CBD & melatonin .
-
-✔  Non-Psychoactive & Legal – Contains less than 0.2% THC , ensuring you get all the benefits without intoxication .
-
-✔  All-Natural, Non-Habit Forming – A safe, plant-based alternative to pharmaceutical sleep aids.
-
-✔  Supports Relaxation & Stress Relief – Helps calm the mind and ease anxiety , allowing your body to transition smoothly into sleep.
-
-✔  Convenient & Travel-Friendly – Easy to carry and take on the go, making it ideal for jet lag relief or travel-related sleep disruptions.
-
-How to Use
-
-• Take  one softgel 30-60 minutes before bedtime with a glass of water.
-
-• For best results, use consistently as part of your nightly routine.
-
-• Adjust dosage as needed, but do not exceed the recommended amount.
-
-Works best when combined with a relaxing nighttime routine—limit screen time, create a dark, cool sleep environment, and maintain a consistent bedtime.
-
-Ingredients
-
-•
-Broad-Spectrum CBD
-
-•
-Melatonin
-
-•
-MCT Oil (for enhanced absorption)
-
-•
-Gelatin (softgel capsule)
-
-Who Can Benefit?
-
-✔ Those struggling with insomnia or irregular sleep patterns
-✔ Individuals dealing with stress or anxiety-related sleep issues
-✔ Anyone looking for a natural, non-habit-forming sleep aid
-
-Order Now & Experience the Difference
-
-Say goodbye to restless nights and wake up feeling recharged. Try our CBD Softgels with Melatonin today and take the first step towards better sleep!23:["$","$L1f","14937943638402",{"product":{"id":"14937943638402","handle":"cbd-softgels-with-melatonin-28-for-50-after-discount","title":"CBD SoftGels with 1 mg of Melatonin £28 for 50","description":"$26","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Softgels_with_Melatonin_1mg_50_Capsules.jpg?v=1772951303","alt":"CBD SoftGels with 1 mg of Melatonin £28 for 50","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","new","Sale"],"variants":[{"id":"55063956881794","cartId":"55063956881794","title":"Default Title","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-softgels-with-melatonin-28-for-50-after-discount"},"locale":"en"}]
+Experience the difference a little bliss can make.21:["$","$L1e","15004004352386",{"product":{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"25mg CBD Fruit Gummies","description":"$24","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},"locale":"en"}]
+22:["$","$L1e","14937943638402",{"product":{"id":"14937943638402","handle":"cbd-softgels-with-melatonin-28-for-50-after-discount","title":"CBD SoftGels with 1 mg of Melatonin £28 for 50","description":"Fresh stock has arrived.\n\n NOW ON - 50 Softgels - ONLY £28 (after discount)\n with every order\n\nWhy Choose CBD Softgels with Melatonin?\n\n✔  Precise, Pre-Measured Dosage – No more guesswork—each softgel contains the perfect blend of CBD & melatonin .\n\nHow to Use\n\n• Take  one softgel 30-60 minutes before bedtime with a glass of water.\n\n• For best results, use consistently as part of your nightly routine.\n\n• Adjust dosage as needed, but do not exceed the recommended amount.\n\nIngredients\n\n•\nBroad-Spectrum CBD\n\n•\nMelatonin\n\n•\n\n•\nGelatin (softgel capsule)\n\nOrder Now & Experience the Difference\n\nSay goodbye to restless nights and wake up feeling recharged.","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Softgels_with_Melatonin_1mg_50_Capsules.jpg?v=1772951303","alt":"CBD SoftGels with 1 mg of Melatonin £28 for 50","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","new","Sale"],"variants":[{"id":"55063956881794","cartId":"55063956881794","title":"Default Title","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-softgels-with-melatonin-28-for-50-after-discount"},"locale":"en"}]

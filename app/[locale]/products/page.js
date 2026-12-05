@@ -1,6 +1,7 @@
 import ProductBrowser from '../../../components/ProductBrowser';
 import { getProducts } from '../../../lib/shopify';
 import { t } from '../../../lib/i18n';
+import { siteUrl } from '../../../lib/site-url';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -9,8 +10,8 @@ export async function generateMetadata({ params }) {
     title: d.all,
     description: d.browseCount(0).replace('0 ', ''),
     alternates: {
-      canonical: `https://cleverbotanicals.com/${locale}/products`,
-      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/products`])),
+      canonical: siteUrl(`/${locale}/products`),
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, siteUrl(`/${language}/products`)])),
     },
   };
 }

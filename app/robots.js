@@ -1,9 +1,9 @@
+import { siteUrl } from '../lib/site-url';
+
 export default function robots() {
-  const isProduction = process.env.VERCEL_ENV === 'production' || !process.env.VERCEL_ENV;
+  const isProduction = process.env.VERCEL_ENV === 'production';
   return {
-    rules: isProduction
-      ? { userAgent: '*', allow: '/' }
-      : { userAgent: '*', disallow: '/' },
-    sitemap: 'https://cleverbotanicals.com/sitemap.xml',
+    rules: { userAgent: '*', allow: '/' },
+    ...(isProduction ? { sitemap: siteUrl('/sitemap.xml') } : {}),
   };
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { siteUrl } from '../../../lib/site-url';
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -14,8 +15,8 @@ export async function generateMetadata({ params }) {
     title: legalCopy[0],
     description: legalCopy[1],
     alternates: {
-      canonical: `https://cleverbotanicals.com/${locale}/legal`,
-      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, `https://cleverbotanicals.com/${language}/legal`])),
+      canonical: siteUrl(`/${locale}/legal`),
+      languages: Object.fromEntries(['en','fr','de','es','pt','pl'].map((language) => [language, siteUrl(`/${language}/legal`)])),
     },
   };
 }

@@ -12,6 +12,10 @@ npm run dev
 
 Open http://localhost:3000. Deploy to Vercel by importing the repository and adding environment variables.
 
+Set `NEXT_PUBLIC_SITE_URL` in the Vercel project environment to `https://cleverbotanicals.com`; it controls the canonical metadata, sitemap, and robots sitemap URL. Internal navigation stays host-relative so the preview works before the domain switch.
+
+Legacy URL handling uses permanent redirects: `/{fr|de|es}/...` (and region variants such as `/fr-FR/...`) go to the matching language home; `/{sv|nl}/...` and their region variants go to `/en`; unrecognized paths go to `/en`. On unknown paths, `locale`, `language`, or `lang` query values for those languages are also recognized. Valid routes on the new storefront are preserved.
+
 ## Shopify live catalogue
 
 The catalogue loads the public Shopify product feed, including product images, prices, availability and all published products, without requiring an API token. Product cards link directly to their product pages on the original Shopify store.

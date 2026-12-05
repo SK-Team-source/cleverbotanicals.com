@@ -1,7 +1,8 @@
-import {notFound} from 'next/navigation';
+import {notFound,redirect} from 'next/navigation';
 import ProductBrowser from '../../../../components/ProductBrowser';
 import {collections,getProducts} from '../../../../lib/shopify';
 import {getCollectionText,t} from '../../../../lib/i18n';
+import {siteUrl} from '../../../../lib/site-url';
 
 export async function generateMetadata({params}) {
  const {locale,handle}=await params;
@@ -12,8 +13,8 @@ export async function generateMetadata({params}) {
   title:copy?.title||d.all,
   description:copy?.description||d.collectionIntro,
   alternates:{
-   canonical:`https://cleverbotanicals.com/${locale}/collections/${handle}`,
-   languages:Object.fromEntries(['en','fr','de','es','pt','pl'].map(language=>[language,`https://cleverbotanicals.com/${language}/collections/${handle}`]))
+   canonical:siteUrl(`/${locale}/collections/${handle}`),
+   languages:Object.fromEntries(['en','fr','de','es','pt','pl'].map(language=>[language,siteUrl(`/${language}/collections/${handle}`)]))
   }
  };
 }
@@ -27,6 +28,7 @@ export default async function Collection({params}) {
   const collectionText=getCollectionText(locale,handle,col);
   const all=await getProducts();
   const products=handle==='all'?all:all.filter(p=>(p.collections||[p.collection]).includes(handle));
+  if(handle==='cbd-flowers-herbs'&&!products.length)redirect(`/${locale}/products`);
 
   return (
     <section className={`section page-section collection-page${isMostPopular ? ' collection-page-most-popular' : ''}`}>
