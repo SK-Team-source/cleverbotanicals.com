@@ -1,14 +1,14 @@
 {
-  "/robots.txt/route": "/robots.txt",
-  "/sitemap.xml/route": "/sitemap.xml",
-  "/icon.svg/route": "/icon.svg",
   "/_not-found/page": "/_not-found",
+  "/icon.svg/route": "/icon.svg",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/robots.txt/route": "/robots.txt",
   "/page": "/",
-  "/[locale]/about/page": "/[locale]/about",
-  "/[locale]/page": "/[locale]",
-  "/[locale]/collections/[handle]/page": "/[locale]/collections/[handle]",
-  "/[locale]/products/page": "/[locale]/products",
   "/[locale]/legal/page": "/[locale]/legal",
+  "/[locale]/collections/[handle]/page": "/[locale]/collections/[handle]",
+  "/[locale]/page": "/[locale]",
+  "/[locale]/about/page": "/[locale]/about",
+  "/[locale]/products/[handle]/page": "/[locale]/products/[handle]",
   "/[locale]/contact/page": "/[locale]/contact",
-  "/[locale]/products/[handle]/page": "/[locale]/products/[handle]"
+  "/[locale]/products/page": "/[locale]/products"
 }

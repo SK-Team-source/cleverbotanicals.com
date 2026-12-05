@@ -9,7 +9,7 @@ d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[7150,[],""]
 :HL["/_next/static/css/b6979a417cbf4eaf.css","style"]
-0:{"P":null,"b":"9-P0TUGX2FLivvUSHCQLP","p":"","c":["","pt"],"i":false,"f":[[["",{"children":[["locale","pt","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","pt","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+0:{"P":null,"b":"Ix7LqqoWHykcwY7acBf4O","p":"","c":["","pt"],"i":false,"f":[[["",{"children":[["locale","pt","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","pt","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
 12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"BagProvider"]
 13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
@@ -245,44 +245,4 @@ Furthermore, the blend is guaranteed to be allergen-free, GMO-free, and non-irra
 To ensure the highest level of consumer safety, the product undergoes rigorous quality testing to verify it is free from heavy metals and mycotoxins.
 
 CBD should not be used as a substitute for prescribed medications without consulting with a healthcare professional first.21:["$","$L1e","6876838723702",{"product":{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$24","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},"locale":"pt"}]
-25:T467,Key Features:
-
-•
-
-•
-Delicious Natural Fruit Flavours: Savour the taste of nature with our assorted fruit flavours (e.g., Strawberry, Orange, Raspberry, Lemon).
-We use natural fruit essences for an authentic and satisfying taste experience.
-
-•
-Easy & Convenient Dosing: No droppers, no measuring – just pop a gummy!
-
-•
-
- NOW ON - 50 Gummies
- with every order
-
-•
-
-•
-
-•
-
-•
-
-Directions for Use: Take 1-2 gummies daily, or as needed.
-Chew thoroughly before swallowing.
-Start with a lower dose and gradually increase until you find your optimal serving.
-
-Ingredients: Broad-Spectrum Hemp Extract (CBD), Organic Cane Sugar, Tapioca Syrup, Purified Water, Pectin, Citric Acid, Natural Fruit Flavors, Natural Colors (from fruit and vegetable juices), Malic Acid, Sodium Citrate.
-
-Available Sizes:
-
-• 30-count
-
-• 50-count
-
-Why Choose Blissful Botanicals ?
-Our CBD Fruit Gummies are a testament to our commitment to quality, efficacy, and deliciousness.
-We ensure every batch meets the highest standards, so you can trust you're getting a product that truly works.
-
-Experience the difference a little bliss can make.22:["$","$L1e","15004004352386",{"product":{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"25mg CBD Fruit Gummies","description":"$25","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},"locale":"pt"}]
+22:["$","$L1e","15004004352386",{"product":{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"CBD Fruit Gummies","description":"CBD fruit gummies. 30- and 50-count options.","seoDescription":"CBD fruit gummies. 30- and 50-count options.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},"locale":"pt"}]
