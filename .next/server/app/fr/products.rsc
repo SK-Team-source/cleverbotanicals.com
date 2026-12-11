@@ -9,7 +9,7 @@ d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[7150,[],""]
 :HL["/_next/static/css/b6979a417cbf4eaf.css","style"]
-0:{"P":null,"b":"Ix7LqqoWHykcwY7acBf4O","p":"","c":["","fr","products"],"i":false,"f":[[["",{"children":[["locale","fr","d"],{"children":["products",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","fr","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["products",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+0:{"P":null,"b":"8RirvwQtzCAW5ohN0oSTC","p":"","c":["","fr","products"],"i":false,"f":[[["",{"children":[["locale","fr","d"],{"children":["products",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6979a417cbf4eaf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container section","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is not available."}],["$","$L4",null,{"href":"/en","children":"Return home →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":[["locale","fr","d"],["$","$1","c",{"children":[null,"$L5"]}],{"children":["products",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[6384,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
 12:I[765,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"BagProvider"]
 13:I[755,["592","static/chunks/c15bf2b0-23b96f27db3d4449.js","619","static/chunks/619-ba102abea3e3d0e4.js","171","static/chunks/171-b0769836dd69b0e6.js","765","static/chunks/765-e066b50b5867701d.js","450","static/chunks/app/%5Blocale%5D/layout-95da4162e56f7927.js"],"default"]
@@ -392,7 +392,7 @@ Additional Information:
 
 • Gluten-free
 
-• Ethically sourced1c:T1a08,Good in the morning and after a busy day at work.
+• Ethically sourced1c:T1a0f,Good in the morning and after a busy day at work.
 
 The product comes in 3 variants;
 
@@ -404,9 +404,9 @@ The product comes in 3 variants;
 
 If you are already consuming other CBD products, then no need for Water Soluble or added hemp tea as the taste becomes somewhat medicinal due to the hemp extract's naturally bitter taste.
 
-50g -  ONLY £21 (after discount) (no hemp tea)
+50g -  ONLY £20.80 (after discount) (no hemp tea)
 50g -  ONLY £24 (after discount) (with 5g of hemp tea to add to each brew)
-50g + 10ml WaterSoluble - ONLY £33 (after discount)
+50g + 10ml WaterSoluble - ONLY £32.80 (after discount)
 
 The organic ingredients work on so many levels that can help one feel
 That's because they have unique properties that stimulate neurotransmitters, like dopamine, inside your brain.
@@ -493,7 +493,7 @@ Hemp tea is made using hemp leaves or flower buds.
 It has a greenish-brown colour and a bitter flavour, which is not very popular to consume as tea on its own.
 However, combined with our carefully picked combination, it works well and is a much tastier product than when consumed on its own
 
-Organic Nettle (Urtica Docia)
+Organic Nettle (Urtica dioica)
 
 Scientific research into nettle tea is rather limited.
 
@@ -750,7 +750,7 @@ Please check the instructions and specifications by  clicking here .
 
 Please check the instructions and specifications by  clicking here .
 
-Please see the Blog on the subject that explains the ingredients in depth by clicking here .1e:T1903,We are delighted to collaborate with Eden Aromata and Swiss Organic Partners to produce a range of CBD Oil for CleverBotanics .
+Please see the Blog on the subject that explains the ingredients in depth by clicking here .1e:T1825,We are delighted to collaborate with Eden Aromata and Swiss Organic Partners to produce a range of CBD Oil for CleverBotanics .
 This product has Sunflower Oil as a carrier oil for the CBD.
 This is particularly good if you have allergies to Coconut oil, which is what the other CBD oil with MCT comprises.
 
@@ -758,9 +758,9 @@ Eden Aromata Natural Organic CBD Oil 20% - Full Spectrum(1500mg) 10 ml and Eden 
 
  NOW ON for Full Spectrum
 
-ONLY £18 (after discount) for 5% 10ml 500 mg CBD
-ONLY £32 (after discount) for (20%-10ml) 1500 mg CBD
-ONLY £80 (after discount) for 20%  30ml - 4500 mg CBD
+ONLY £17.60 (after discount) for 5% 10ml 500 mg CBD
+ONLY £25.60 (after discount) for (20%-10ml) 1500 mg CBD
+ONLY £72.00 (after discount) for 20%  30ml - 4500 mg CBD
 
 Our Original Classic oil is produced by Swiss Organic Partners.
 
@@ -826,58 +826,28 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 How to use:
@@ -974,7 +944,7 @@ Please check the instructions and specifications for  Full Spectrum 15% by clic
 
 Please see the Lab Report and Analysis by clicking here .
 
-It is selected as one of the 10 Best CBD Oils in the UK  (2019)   Clicking here.1f:T1144,The new 30ml  24% or 30% Hemp Extract CBD Oil with 7200mg or 9000mg of CBD and CBG in the bottle is our best-selling range of CBD oil.
+It is selected as one of the 10 Best CBD Oils in the UK  (2019)   Clicking here.1f:T105d,The new 30ml  24% or 30% Hemp Extract CBD Oil with 7200mg or 9000mg of CBD and CBG in the bottle is our best-selling range of CBD oil.
 The Medical grade is the highest quantity of CBD and another beneficial cannabinoid to help most conditions.
 The new batch has higher quantity of CBG that should please all the customers in the last 2 years that have been asking for higher CBG content.
 
@@ -1016,58 +986,28 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Eden Aromata  is one of the world’s leading producers of organic hemp-based products in Switzerland.
@@ -1091,7 +1031,7 @@ Their CBD products are developed from high-grade organic hemp, using supercritic
 
 All products are third-party lab tested to ensure that they contain less than 0.2% THC and are 100% EU Legal.
 
-For quantity purchases, please apply for our 'Wholesale Account' by   Clicking here .20:T13f0,The  lower price,  10ml 24% oil with 2400mg or the ultra strength 30% hemp extract CBD +CBG  oil with  3000mg of CBD in the bottle, is our best-selling CBD oil range .
+For quantity purchases, please apply for our 'Wholesale Account' by   Clicking here .20:T1309,The  lower price,  10ml 24% oil with 2400mg or the ultra strength 30% hemp extract CBD +CBG  oil with  3000mg of CBD in the bottle, is our best-selling CBD oil range .
 
 At CleverBotanics UK, we do understand the importance of high-quality ingredients and the need to scrutinise the processing from seed to sale.
 We are delighted to collaborate with Eden Aromata and Swiss Organic Products to produce a range of CBD Oil for CleverBotanics .
@@ -1127,70 +1067,40 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Eden Aromata  is one of the World’s leading producers of organic Hemp-based products in the UK and has procured Eden Aromata original products in Switzerland that has a worldwide reputation for lovingly hand-grown and refined in the Alps of Switzerland.
 Eden Aromata  does understand the importance of only using the finest natural ingredients, guaranteeing that their products meet the highest standards attainable in terms of quality, consistency and effect.
 
-Product: Eden Aromata Broad Spectrum Super Strenght Hemp Extract CBD Oil (Medical Grade)
+Product: Eden Aromata Broad Spectrum Super Strength Hemp Extract CBD Oil (Medical Grade)
 Volume: They come in 10 ml format (See the store for other options)
 
 Strength: High Strength with 2400 mg of CBD in the 10ml bottle
 Type: THC under 0.2%
 Made in: Eu Product, originated in Switzerland and Bottled in the UK by Eden Aromata
-Administration: By both Pippete has measurements and the Spray Pump.
+Administration: By both Pipette has measurements and the Spray Pump.
 Comes in a white bottle to ensure high reflection against a strong light source, heat and ultraviolet.
 Attributes:  Organic, CBDa Free, Non-GMO, Vegan, Gluten-Free, Chlorophyll Free, carrier oil is MCT (Coconut based)
 
@@ -1284,7 +1194,7 @@ Please see the Lab Report and Analysis  for Full Spectrum CBD Oil 24% b y click
 
 For quantity purchase please apply for our 'Wholesale Account' by   Clicking here .
 
-Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here21:T167c,The new 12% Hemp Extract CBD Oil, 30ml with 3600mg of CBD and 300mg of CBG in both  Full & Broad-Spectrum bottles, is our best-selling CBD oil that also contains other useful cannabinoids to help most conditions.
+Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here21:T1595,The new 12% Hemp Extract CBD Oil, 30ml with 3600mg of CBD and 300mg of CBG in both  Full & Broad-Spectrum bottles, is our best-selling CBD oil that also contains other useful cannabinoids to help most conditions.
 The new Full-Spectrum stock has arrived with <0.2% THC to complement the Zero THC Broad Spectrum version.
 
 At CleverBotanics UK, we understand the importance of high-quality organic ingredients and the need to scrutinise the processing from seed to sale.
@@ -1324,64 +1234,34 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Eden Aromata  is one of the World’s leading producers of organic Hemp-based products in Switzerland that has a worldwide reputation for lovingly hand-grown and refined in the Alps of Switzerland.
 Eden Aromata  does understand the importance of only using the finest natural ingredients, guaranteeing that their products meet the highest standards attainable in terms of quality, consistency and effect.
 
-Product: Eden Aromata Broad Spectrum as well as Full Spectrum Option, High Strenght Hemp Extract CBD Oil
+Product: Eden Aromata Broad Spectrum as well as Full Spectrum Option, High Strength Hemp Extract CBD Oil
 Volume: They come in a 30 ml format with  high strength at 12% (See the store for other 6% options)
 
 Strength: From 3600mg  of CBD and 300mg of CBG in a 30ml Bottle
@@ -1454,13 +1334,13 @@ Please see the Lab Report and Analysis  for Full Spectrum CBD Oil 12% by clicki
 
 For quantity purchases, please apply for our 'Wholesale Account' by  Clicking here .
 
-Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.22:T17f6,The new 12% Hemp Extract CBD Oil with 1200mg of CBD in both Full/Broad-Spectrum bottle is our best-selling CBD oil that also contains other useful cannabinoids to help most conditions.
+Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.22:T1712,The new 12% Hemp Extract CBD Oil with 1200mg of CBD in both Full/Broad-Spectrum bottle is our best-selling CBD oil that also contains other useful cannabinoids to help most conditions.
 The new Full-Spectrum stock has arrived with <0.2% THC to complement the Zero THC Broad Spectrum version.
 
 At CleverBotanics UK we do understand the importance of high-quality ingredients and the need to scrutinise the processing from seed to sale.
 by Eden Aromata.
 
- NOW ON -  ONLY £32 Full-Spectrum (after discount)
+ NOW ON -  ONLY £28.00 Full-Spectrum (after discount)
 
 For larger quantity of  30ml bottle Lab report
 
@@ -1497,64 +1377,34 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Eden Aromata  is one of the World’s leading producers of organic Hemp-based products in the UK and has procured Edenaromata original products in Switzerland that has the worldwide reputation for, lovingly hand-grown and refined in the Alps of Switzerland.
 Eden Aromata  does understand the importance of only using the finest natural ingredients, guaranteeing that their products meet the highest standards attainable in terms of quality, consistency and effect.
 
-Product: Eden Aromata Broad Spectrum as well as Full Spectrum Option, High Strenght Hemp Extract CBD Oil
+Product: Eden Aromata Broad Spectrum as well as Full Spectrum Option, High Strength Hemp Extract CBD Oil
 Volume: They come in 10 ml format (See the store for other options)
 
 Strength: High Strength with 1200 mg of CBD in the 10ml bottle
@@ -1638,7 +1488,7 @@ Please see the Lab Report and Analysis  for Full Spectrum CBD Oil 12% by clicki
 
 For quantity purchase please apply for our 'Wholesale Account' by   Clicking here .
 
-Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.23:T1429,The new  6% Hemp Extract CBD Oil with 1800mg of CBD and 150mg of CBG  in the bottle is our best-selling range of CBD oil.
+Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.23:T1342,The new  6% Hemp Extract CBD Oil with 1800mg of CBD and 150mg of CBG  in the bottle is our best-selling range of CBD oil.
 The product contains a good quantity of CBD and other valuable cannabinoids to help most conditions.
 Full-spectrum products with <0.2% THC are available for purchase.
 
@@ -1687,58 +1537,28 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Eden Aromata is one of the world’s leading producers of organic hemp-based products in Switzerland.
@@ -1765,7 +1585,7 @@ Please see the Lab Report and Analysis  for Full Spectrum CBD Oil 24% b y click
 
 For quantity purchases, please apply for our 'Wholesale Account' by   Clicking here .
 
-Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.24:T152b,The new Full Spectrum options,  featuring  6% Hemp Extract CBD Oil with 600mg   of CBD per bottle, are our best-selling range of CBD oil that also contains other useful cannabinoids to help address most conditions.
+Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.24:T1444,The new Full Spectrum options,  featuring  6% Hemp Extract CBD Oil with 600mg   of CBD per bottle, are our best-selling range of CBD oil that also contains other useful cannabinoids to help address most conditions.
 The new stock has arrived, complying with the new UK standards for Broad-Spectrum or Full-Spectrum low THC content now has some CBG content too.
 Sadly, we are out of stock for this item.
 However, we do have the same oil bottled here in the UK by Eden Aromata.
@@ -1816,58 +1636,28 @@ Link
 Medium  6%
 10ml/30ml
 600mg/1800mg
-£24/£40
+£24.00 / £40.00
 10ml -  30ml
 
 Strong 12%
 10ml/30ml
 1200mg/3600mg
-
-£32/£56
-
+£28.00 / £48.00
 10ml - 30ml
 
 Super Strong 24%
 10ml/30ml
 2400mg/7200mg
-£48/£96
-10ml - 30ml
-
-24% Hemp Extract CBD Oil
-
-10ml/30ml
-2400mg/7200mg
-£48/£104
-10ml - 30ml
-
-Water-Soluble SOP
-10ml/30ml
-2.5%(High Strength)
-
-£24/£60
-10ml - 30ml
-
-Roll-On Serum
-6ml
-150mg
-
-£20
-6ml
-
-EA Serum Bottle
-10ml/30ml
-250mg/750mg
-£20/ £36
-
+£40.00 / £80.00
 10ml - 30ml
 
 SOP Full Spectrum 5%
 10ml/30ml
 500mg/1500mg
-£18/ £32
+£17.60 / £32.00
 10ml - 30ml
 
-Price shown is calculated after deducting the seasonal 20% discount.
+The prices shown use the 20% discount code AUTUMN20 .
 'SOP' - Swiss Organic Partners  |  'EA' - Eden Aromata
 
 Edenaromata is one of the World’s leading producers of organic Hemp-based products in Switzerland that has a worldwide reputation for lovingly hand-grown and refined in the Alps of Switzerland.
@@ -1893,14 +1683,14 @@ Please see the Lab Report and Analysis  for Full Spectrum CBD Oil 24% b y click
 
 For quantity purchases please apply for our 'Wholesale Account' by   Clicking here .
 
-Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.25:T63e,This is the first time we add a none hemp or CBD product to our range.
+Selected as the 10 Best CBD Oils in the UK (2019)   Clicking here.25:T63c,This is the first time we add a non-hemp or CBD product to our range.
 Saffron is a spice derived from the flower of Crocus sativus, commonly known as the “saffron crocus.”
 
 The domesticated saffron crocus, Crocus sativus, is an autumn-flowering perennial plant unknown in the wild.
 It probably descends from the eastern Mediterranean autumn-flowering Crocus cartwrightianus, which is also known as “wild saffron” and originated in Crete or mainland Greece.
-An origin in Southwest Asia, although often suspected, has been disapproved by agricultural research.
+An origin in Southwest Asia, although often suspected, has been disproved by agricultural research.
 
-Its recorded history is attested in a 7th-century BC Assyrian botanical treatise compiled under Ashurbanipa.
+Its recorded history is attested in a 7th-century BC Assyrian botanical treatise compiled under Ashurbanipal.
 The ancient Greeks and Romans used saffron as perfume, and saffron is mentioned in the Chinese materia medica from the 1550s.
 
 Eden Aromata saffron comes from Khorasan province, the world capital of saffron, due to the long experience with its cultivation, and the transfer of methods of growing and harvesting from generation to generation.
@@ -1913,4 +1703,4 @@ Other than a usage as an aromatic spice, one can also use it to make Tea.
 Saffron tea can be prepared plain, by steeping the threads in hot water.
 But the spice can have a strong and bitter taste.
 For this reason, many recipes feature the herb paired a variety of different ways.
-You can mix it in with tea leaves, or add other herbs and spices.6:["$","section",null,{"className":"section page-section","id":"catalogue","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"page-intro","children":[["$","span",null,{"className":"eyebrow","children":"CLEVER BOTANICS / CATALOGUE"}],["$","h1",null,{"children":"Tous les produits"}],["$","p",null,{"children":"Parcourez 18 produits. Les achats sont finalisés en toute sécurité sur le site officiel Shopify."}]]}],["$","$L17",null,{"products":[{"id":"15302090457474","handle":"imperial-organic-mushroom-powder-blend-with-added-cbd","title":"Imperial Organic Mushroom Powder: The 7-Mushroom & Cannabinoid Synergy Matrix","description":"$18","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder: The 7-Mushroom & Cannabinoid Synergy Matrix","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["7-Mushroom Blen","Adaptogens","CBD","CBD and Mushrooms","Eden Aromata","edible","Immune Support","Lions Mane","new","Nootropic","Reishi"],"variants":[{"id":"56510301405570","cartId":"56510301405570","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-organic-mushroom-powder-blend-with-added-cbd"},{"id":"15301021008258","handle":"neuro-energetic-daily-blend","title":"Creatine + CBD & CBG – Ultimate Performance Blend","description":"$19","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/holisticcoverageofourblend.webp?v=1774371699","alt":"Creatine + CBD & CBG – Ultimate Performance Blend","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["CBD for Athletes","CBG","Creatine","Eden Aromata","Inflammation Support","Muscle Recovery","Performance Blend","Post-Workout","Sports Nutrition"],"variants":[{"id":"56507135590786","cartId":"56507135590786","title":"Default Title","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"all","collections":["all"],"url":"https://cleverbotanics.com/products/neuro-energetic-daily-blend"},{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$1a","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"CBD Fruit Gummies","description":"CBD fruit gummies. 30- and 50-count options.","seoDescription":"CBD fruit gummies. 30- and 50-count options.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},{"id":"14937943638402","handle":"cbd-softgels-with-melatonin-28-for-50-after-discount","title":"CBD Softgels with Melatonin","description":"CBD softgels with melatonin. Available in a 50-count pack.","seoDescription":"CBD softgels with melatonin. Available in a 50-count pack.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Softgels_with_Melatonin_1mg_50_Capsules.jpg?v=1772951303","alt":"CBD SoftGels with 1 mg of Melatonin £28 for 50","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","new","Sale"],"variants":[{"id":"55063956881794","cartId":"55063956881794","title":"Default Title","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-softgels-with-melatonin-28-for-50-after-discount"},{"id":"6876834889846","handle":"royal-cbd-cacao","title":"Royal CBD Cacao Blend","description":"CBD cacao blend. Refer to the product packaging for composition and serving details.","seoDescription":"CBD cacao blend. Refer to the product packaging for composition and serving details.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Royal_CBD_cacao_powder.jpg?v=1772960665","alt":"Royal CBD Cacao with 500mg of CBD","price":{"amount":"41.00","currencyCode":"GBP"},"tags":["CBD","CBD Cacao","CBD Drink Mix","edible","new","Vegan"],"variants":[{"id":"40092013461622","cartId":"40092013461622","title":"60g","available":true,"price":{"amount":"41.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness"],"url":"https://cleverbotanics.com/products/royal-cbd-cacao"},{"id":"6817282818166","handle":"cbd-coffee-with-35mg-of-cbd-at-320-after-discount","title":"Royal Wellness Coffee","description":"Available in Decaf Americano and CBD Coffee options. Refer to the product packaging for composition and preparation details.","seoDescription":"Available in Decaf Americano and CBD Coffee options. Refer to the product packaging for composition and preparation details.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Royal_Wellness_Americano_coffee_regular_or_decaf_infused_coffee.jpg?v=1772961751","alt":"Royal Wellness Decaf or Regular Americano Coffee £14","price":{"amount":"28.00","currencyCode":"GBP"},"tags":["Americano","Broad Spectrum CBD","CBD","CBD Coffee","CBD Oil","Chocolate","Dark Chocolate","Decaf CBD Coffee","new"],"variants":[{"id":"40464769581174","cartId":"40464769581174","title":"Decaff Americano","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Decaff Americano"}]},{"id":"40464769613942","cartId":"40464769613942","title":"CBD Coffee","available":false,"price":{"amount":"28.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Coffee"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-coffee-with-35mg-of-cbd-at-320-after-discount"},{"id":"6810242744438","handle":"cbd-chocolate-bar","title":"Dark / Lucuma Milk / Radeks Lions Mane Chocolate with 15mg of CBD at £3.20","description":"$1b","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Radeks_Lion_s_Mane_CBD_Chocolate_Dark_or_Lucuma_Milk_15mg.jpg?v=1772962210","alt":"Dark / Lucuma Milk / Radeks Lions Mane Chocolate with 15mg of CBD at £3.20","price":{"amount":"3.99","currencyCode":"GBP"},"tags":["75% Dark Chocolate","CBD","CBD Oil","Chocolate","Dark Chocolate","Lion's Mane","Lucuma Milk","new","Organic Chocolate"],"variants":[{"id":"39905254539382","cartId":"39905254539382","title":"Lucuma Milk Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"Lucuma Milk Chocolate Bar"}]},{"id":"39905254572150","cartId":"39905254572150","title":"75% Dark CBD Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"75% Dark CBD Chocolate Bar"}]},{"id":"41403850358902","cartId":"41403850358902","title":"Lions Mane Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"Lions Mane Chocolate Bar"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-chocolate-bar"},{"id":"6728463253622","handle":"herbaly-wellness-collection","title":"Royal Wellness Tea Collection (pure) @ £21 or £33 (with Water-Soluble CBD)","description":"$1c","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/A_steaming_cup_of_luxury_wellness_tea_part_of_a_daily_zen_ritual_for_stress_relief_and_balance..jpg?v=1772963570","alt":"Royal Wellness Tea Collection (pure) @ £21 or £33 (with Water-Soluble CBD)","price":{"amount":"26.00","currencyCode":"GBP"},"tags":["Caffeine-Free","CBD Tea","Eden Aromata","Immune Support","Organic Herbal Tea","outlet","Relaxation","Saffron Tea","Wellness Tea"],"variants":[{"id":"39722215374966","cartId":"39722215374966","title":"Royal Tea Collection Pure","available":true,"price":{"amount":"26.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection Pure"}]},{"id":"39722215407734","cartId":"39722215407734","title":"Royal Tea Collection with Hemp Tea","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection with Hemp Tea"}]},{"id":"39722215440502","cartId":"39722215440502","title":"Royal Tea Collection with 10ml Water Soluble","available":true,"price":{"amount":"41.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection with 10ml Water Soluble"}]}],"available":true,"collection":"cosmetics-skin-care","collections":["all","cosmetics-skin-care","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/herbaly-wellness-collection"},{"id":"4529147052150","handle":"aromatic-balm","title":"Eden Aromata High Enterage Super Strong Aromatic Balm Salve 1530 mg & 2300 mg CBD","description":"$1d","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Eden_Aromata_Super_Strong_CBD.jpg?v=1773064320","alt":"Eden Aromata High Enterage Super Strong Aromatic Balm Salve 1530 mg & 2300 mg CBD","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["2300mg CBD","Arnica Infused","Aromatic Balm","Balm","High Strength CBD","Massage Balm","new","Skin Care"],"variants":[{"id":"32078844690550","cartId":"32078844690550","title":"30ml Full Spectrum 2300mg CBD Balm","available":true,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"30ml","value":"30ml Full Spectrum 2300mg CBD Balm"}]},{"id":"32078844985462","cartId":"32078844985462","title":"20ml Full-Spectrum 1530 mg CBD Balm","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"30ml","value":"20ml Full-Spectrum 1530 mg CBD Balm"}]}],"available":true,"collection":"cosmetics-skin-care","collections":["all","cosmetics-skin-care","most-popular"],"url":"https://cleverbotanics.com/products/aromatic-balm"},{"id":"4385105674358","handle":"natural-organic-cbd-oil-15-full-spectrum1500mg","title":"EdenAromata Full Spectrum Organic CBD Oil - 5% & 20% in 10ml and 30ml bottles","description":"$1e","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/CBD_4500mg_2_4b0d5a59-3c22-474d-828f-c53d3f21f167.jpg?v=1606105773","alt":"EdenAromata Full Spectrum Organic CBD Oil - 5% & 20% in 10ml and 30ml bottles","price":{"amount":"22.00","currencyCode":"GBP"},"tags":["20% CBD","5% CBD","CBD","CBD Oil","Eden Aromata","edible","Entourage Effect","Full Spectrum","Sale","Swiss Organic Partners"],"variants":[{"id":"31403739676790","cartId":"31403739676790","title":"10ml - 5%","available":true,"price":{"amount":"22.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10ml - 5%"}]},{"id":"31403739709558","cartId":"31403739709558","title":"10ml - 20%","available":true,"price":{"amount":"32.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10ml - 20%"}]},{"id":"31418390741110","cartId":"31418390741110","title":"30ml - 5%","available":true,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"30ml - 5%"}]},{"id":"31418391789686","cartId":"31418391789686","title":"30ml - 20%","available":true,"price":{"amount":"90.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"30ml - 20%"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/natural-organic-cbd-oil-15-full-spectrum1500mg"},{"id":"4256297517174","handle":"eden-aromata-broad-spectrum-hemp-extract-oil-24-30ml-3600mg-cbd-high-strength","title":"Super Strength 30ml Hemp Extract Oil - 24% or 30% 7200/9000mg CBD/CBG","description":"$1f","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/EASuperStrengthOil2430ml7200mg.jpg?v=1606107137","alt":"Super Strength 30ml Hemp Extract Oil - 24% or 30% 7200/9000mg CBD/CBG","price":{"amount":"100.00","currencyCode":"GBP"},"tags":["30ml CBD Oil","7200mg CBD","9000mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Full Spectrum","Hemp Extract","High Potency CBD","on sale","outlet","Sale","Super Strength CBD","Swiss Organic Partners"],"variants":[{"id":"31607056957558","cartId":"31607056957558","title":"24% Full spectrum","available":true,"price":{"amount":"100.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"24% Full spectrum"}]},{"id":"39631940812918","cartId":"39631940812918","title":"30% Full Spectrum","available":true,"price":{"amount":"120.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"30% Full Spectrum"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","outlet","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-broad-spectrum-hemp-extract-oil-24-30ml-3600mg-cbd-high-strength"},{"id":"4256296435830","handle":"eden-aromata-broad-spectrum-hemp-extract-oil-24-10ml-1200mg-cbd-high-strength-39-2-after-discount","title":"Super Strength 10ml Hemp Oil 24% 2400mg or 30% 3000mg CBD + CBG","description":"$20","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Full_Spectrum_2400mg_2.jpg?v=1580364359","alt":"Super Strength 10ml Hemp Oil 24% 2400mg or 30% 3000mg CBD + CBG","price":{"amount":"50.00","currencyCode":"GBP"},"tags":["10ml CBD Oil","2400mg CBD","3000mg CBD","CBD Oil","Eden Aromata","Full Spectrum","High Potency","High Potency CBD","Sale","Swiss Grown","Swiss Organic Partners"],"variants":[{"id":"31607089758326","cartId":"31607089758326","title":"24% Full Spectrum","available":true,"price":{"amount":"50.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"24% Full Spectrum"}]},{"id":"39631951855734","cartId":"39631951855734","title":"30% Full Spectrum","available":true,"price":{"amount":"60.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"30% Full Spectrum"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-broad-spectrum-hemp-extract-oil-24-10ml-1200mg-cbd-high-strength-39-2-after-discount"},{"id":"3946844061814","handle":"eden-amorata-full-spectrum-organic-oil-12-30ml-1800mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract 12% 30ml 3600mg CBD/CBG High Strength £52","description":"$21","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/FullSpectrum.png?v=1605861712","alt":"Full Spectrum Hemp Extract 12% 30ml 3600mg CBD/CBG High Strength £52","price":{"amount":"60.00","currencyCode":"GBP"},"tags":["12% CBD","30ml CBD Oil","3600mg CBD","Broad Spectrum CBD","CBD","CBD Oil","CBG Rich","Eden Aromata","Full Spectrum","Hemp Extract","High Potency","Sale","Swiss Grown","UK Legal CBD"],"variants":[{"id":"31392769671286","cartId":"31392769671286","title":"Full-Spectrum-High Strength Oil 12% 30 ml / 30ml","available":true,"price":{"amount":"60.00","currencyCode":"GBP"},"options":[{"name":"Type","value":"Full-Spectrum-High Strength Oil 12% 30 ml"},{"name":"Size","value":"30ml"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-12-30ml-1800mg-cbd-medium-strength"},{"id":"3942689046646","handle":"eden-amorata-full-spectrum-organic-oil-12-10ml-600mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract 12% 10ml 1200mg CBD High Strength £28","description":"$22","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Full_Spectrum_10ml.jpg?v=1579959213","alt":"Full Spectrum Hemp Extract 12% 10ml 1200mg CBD High Strength £28","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["10ml CBD Oil","12% CBD","1200mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Hemp Extract","High Potency","Sale","Swiss Grown","UK Legal CBD"],"variants":[{"id":"31392653181046","cartId":"31392653181046","title":"Full-Spectrum High Strength 1200 mg CBD","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Type","value":"Full-Spectrum High Strength 1200 mg CBD"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-12-10ml-600mg-cbd-medium-strength"},{"id":"3942706282614","handle":"eden-amorata-full-spectrum-organic-oil-6-30ml-600mg-cbd-medium-strength","title":"Full/Broad Spectrum Organic Hemp Extract CBD/CBG Oil 6% (30ml/1800mg)","description":"$23","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/BroadSpectrum1800mg.jpg?v=1606105943","alt":"Full/Broad Spectrum Organic Hemp Extract CBD/CBG Oil 6% (30ml/1800mg)","price":{"amount":"50.00","currencyCode":"GBP"},"tags":["1800mg CBD","30ml CBD Oil","6% CBD","Broad Spectrum CBD","CBD Oil","Eden Aromata","Full Spectrum","Hemp Extract","Sale","Swiss Organic Partners","Value Size"],"variants":[{"id":"31394643542134","cartId":"31394643542134","title":"Full-Spectrum 30ml 6% Hemp Extract CBD OIl","available":true,"price":{"amount":"50.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Full-Spectrum 30ml 6% Hemp Extract CBD OIl"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-6-30ml-600mg-cbd-medium-strength"},{"id":"3946844225654","handle":"eden-aromata-full-spectrum-organic-oil-6-10ml-600mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract CBD Oil 6% (10ml/600mg)","description":"$24","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/600mg.jpg?v=1606106156","alt":"Full Spectrum Hemp Extract CBD Oil 6% (10ml/600mg)","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["6% CBD","600mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Hemp Extract","High Bioavailability","MCT Carrier","on sale","outlet","Sale","Swiss Grown"],"variants":[{"id":"31394666512502","cartId":"31394666512502","title":"Full-Spectrum-10ml 6% Hemp Extract CBD Oil","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Full-Spectrum-10ml 6% Hemp Extract CBD Oil"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","outlet","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-full-spectrum-organic-oil-6-10ml-600mg-cbd-medium-strength"},{"id":"3408900292708","handle":"saffron-uk-herbs-spices-of-eden-aromata","title":"Saffron UK Herbs & Spices of Eden Aromata","description":"$25","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/SaffronUK_816x700_74a3ac3c-0236-4e55-91fd-82c66bb9ed5f.jpg?v=1570620434","alt":"Saffron UK Herbs & Spices of Eden Aromata","price":{"amount":"15.00","currencyCode":"GBP"},"tags":["Antioxidant","Culinary Spices","Grade A Saffron","Hand-Picked","Natural Wellness","outlet","Premium Spices","Saffron","UK Saffron"],"variants":[{"id":"26931305447524","cartId":"26931305447524","title":"5 g","available":true,"price":{"amount":"15.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"5 g"}]},{"id":"26931305480292","cartId":"26931305480292","title":"10g","available":true,"price":{"amount":"25.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/saffron-uk-herbs-spices-of-eden-aromata"}],"locale":"fr"}],false]}]}]
+You can mix it in with tea leaves, or add other herbs and spices.6:["$","section",null,{"className":"section page-section","id":"catalogue","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"page-intro","children":[["$","span",null,{"className":"eyebrow","children":"CLEVER BOTANICS / CATALOGUE"}],["$","h1",null,{"children":"Tous les produits"}],["$","p",null,{"children":"Parcourez 18 produits. Les achats sont finalisés en toute sécurité sur le site officiel Shopify."}]]}],["$","$L17",null,{"products":[{"id":"15302090457474","handle":"imperial-organic-mushroom-powder-blend-with-added-cbd","title":"Imperial Organic Mushroom Powder: The 7-Mushroom & Cannabinoid Synergy Matrix","description":"$18","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder: The 7-Mushroom & Cannabinoid Synergy Matrix","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["7-Mushroom Blen","Adaptogens","CBD","CBD and Mushrooms","Eden Aromata","edible","Immune Support","Lions Mane","new","Nootropic","Reishi"],"variants":[{"id":"56510301405570","cartId":"56510301405570","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-organic-mushroom-powder-blend-with-added-cbd"},{"id":"15301021008258","handle":"neuro-energetic-daily-blend","title":"Creatine + CBD & CBG – Ultimate Performance Blend","description":"$19","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/holisticcoverageofourblend.webp?v=1774371699","alt":"Creatine + CBD & CBG – Ultimate Performance Blend","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["CBD for Athletes","CBG","Creatine","Eden Aromata","Inflammation Support","Muscle Recovery","Performance Blend","Post-Workout","Sports Nutrition"],"variants":[{"id":"56507135590786","cartId":"56507135590786","title":"Default Title","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"all","collections":["all"],"url":"https://cleverbotanics.com/products/neuro-energetic-daily-blend"},{"id":"6876838723702","handle":"imperial-shiitake-organic-mushroom-powder","title":"Imperial Organic Mushroom Powder Blend with added CBD.","description":"$1a","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Imperial_Organic_Mushroom_Powder_Blend_with_CBD.png?v=1772960381","alt":"Imperial Organic Mushroom Powder Blend with added CBD.","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","edible","new"],"variants":[{"id":"40092015231094","cartId":"40092015231094","title":"60g","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/imperial-shiitake-organic-mushroom-powder"},{"id":"15004004352386","handle":"cbd-fruit-gummies","title":"CBD Fruit Gummies","description":"CBD fruit gummies. 30- and 50-count options.","seoDescription":"CBD fruit gummies. 30- and 50-count options.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Gummies_Can_Transform_Your_Daily_Routine.jpg?v=1781530573","alt":"25mg CBD Fruit Gummies","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["new","on sale","outlet","Sale"],"variants":[{"id":"55281719181698","cartId":"55281719181698","title":"CBD Fruit Gummies - 30 Count","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 30 Count"}]},{"id":"55281719214466","cartId":"55281719214466","title":"CBD Fruit Gummies - 50 Count","available":false,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Fruit Gummies - 50 Count"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/cbd-fruit-gummies"},{"id":"14937943638402","handle":"cbd-softgels-with-melatonin-28-for-50-after-discount","title":"CBD Softgels with Melatonin","description":"CBD softgels with melatonin. Available in a 50-count pack.","seoDescription":"CBD softgels with melatonin. Available in a 50-count pack.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/CBD_Softgels_with_Melatonin_1mg_50_Capsules.jpg?v=1772951303","alt":"CBD SoftGels with 1 mg of Melatonin £28 for 50","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["CBD","new","Sale"],"variants":[{"id":"55063956881794","cartId":"55063956881794","title":"Default Title","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Default Title"}]}],"available":true,"collection":"wellness","collections":["all","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-softgels-with-melatonin-28-for-50-after-discount"},{"id":"6876834889846","handle":"royal-cbd-cacao","title":"Royal CBD Cacao Blend","description":"CBD cacao blend. Refer to the product packaging for composition and serving details.","seoDescription":"CBD cacao blend. Refer to the product packaging for composition and serving details.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Royal_CBD_cacao_powder.jpg?v=1772960665","alt":"Royal CBD Cacao with 500mg of CBD","price":{"amount":"41.00","currencyCode":"GBP"},"tags":["CBD","CBD Cacao","CBD Drink Mix","edible","new","Vegan"],"variants":[{"id":"40092013461622","cartId":"40092013461622","title":"60g","available":true,"price":{"amount":"41.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"60g"}]}],"available":true,"collection":"wellness","collections":["all","wellness"],"url":"https://cleverbotanics.com/products/royal-cbd-cacao"},{"id":"6817282818166","handle":"cbd-coffee-with-35mg-of-cbd-at-320-after-discount","title":"Royal Wellness Coffee","description":"Available in Decaf Americano and CBD Coffee options. Refer to the product packaging for composition and preparation details.","seoDescription":"Available in Decaf Americano and CBD Coffee options. Refer to the product packaging for composition and preparation details.","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Royal_Wellness_Americano_coffee_regular_or_decaf_infused_coffee.jpg?v=1772961751","alt":"Royal Wellness Decaf or Regular Americano Coffee","price":{"amount":"28.00","currencyCode":"GBP"},"tags":["Americano","Broad Spectrum CBD","CBD","CBD Coffee","CBD Oil","Chocolate","Dark Chocolate","Decaf CBD Coffee","new"],"variants":[{"id":"40464769581174","cartId":"40464769581174","title":"Decaff Americano","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Decaff Americano"}]},{"id":"40464769613942","cartId":"40464769613942","title":"CBD Coffee","available":false,"price":{"amount":"28.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"CBD Coffee"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-coffee-with-35mg-of-cbd-at-320-after-discount"},{"id":"6810242744438","handle":"cbd-chocolate-bar","title":"Dark / Lucuma Milk / Radeks Lions Mane Chocolate with 15mg of CBD at £3.19","description":"$1b","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Radeks_Lion_s_Mane_CBD_Chocolate_Dark_or_Lucuma_Milk_15mg.jpg?v=1772962210","alt":"Dark / Lucuma Milk / Radeks Lions Mane Chocolate with 15mg of CBD at £3.19","price":{"amount":"3.99","currencyCode":"GBP"},"tags":["75% Dark Chocolate","CBD","CBD Oil","Chocolate","Dark Chocolate","Lion's Mane","Lucuma Milk","new","Organic Chocolate"],"variants":[{"id":"39905254539382","cartId":"39905254539382","title":"Lucuma Milk Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"Lucuma Milk Chocolate Bar"}]},{"id":"39905254572150","cartId":"39905254572150","title":"75% Dark CBD Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"75% Dark CBD Chocolate Bar"}]},{"id":"41403850358902","cartId":"41403850358902","title":"Lions Mane Chocolate Bar","available":true,"price":{"amount":"3.99","currencyCode":"GBP"},"options":[{"name":"Material","value":"Lions Mane Chocolate Bar"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/cbd-chocolate-bar"},{"id":"6728463253622","handle":"herbaly-wellness-collection","title":"Royal Wellness Tea Collection (pure) @ £20.80 or £32.80 (with Water-Soluble CBD)","description":"$1c","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/A_steaming_cup_of_luxury_wellness_tea_part_of_a_daily_zen_ritual_for_stress_relief_and_balance..jpg?v=1772963570","alt":"Royal Wellness Tea Collection (pure) @ £20.80 or £32.80 (with Water-Soluble CBD)","price":{"amount":"26.00","currencyCode":"GBP"},"tags":["Caffeine-Free","CBD Tea","Eden Aromata","Immune Support","Organic Herbal Tea","outlet","Relaxation","Saffron Tea","Wellness Tea"],"variants":[{"id":"39722215374966","cartId":"39722215374966","title":"Royal Tea Collection Pure","available":true,"price":{"amount":"26.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection Pure"}]},{"id":"39722215407734","cartId":"39722215407734","title":"Royal Tea Collection with Hemp Tea","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection with Hemp Tea"}]},{"id":"39722215440502","cartId":"39722215440502","title":"Royal Tea Collection with 10ml Water Soluble","available":true,"price":{"amount":"41.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"Royal Tea Collection with 10ml Water Soluble"}]}],"available":true,"collection":"cosmetics-skin-care","collections":["all","cosmetics-skin-care","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/herbaly-wellness-collection"},{"id":"4529147052150","handle":"aromatic-balm","title":"Eden Aromata High Enterage Super Strong Aromatic Balm Salve 1530 mg & 2300 mg CBD","description":"$1d","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/files/Eden_Aromata_Super_Strong_CBD.jpg?v=1773064320","alt":"Eden Aromata High Enterage Super Strong Aromatic Balm Salve 1530 mg & 2300 mg CBD","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["2300mg CBD","Arnica Infused","Aromatic Balm","Balm","High Strength CBD","Massage Balm","new","Skin Care"],"variants":[{"id":"32078844690550","cartId":"32078844690550","title":"30ml Full Spectrum 2300mg CBD Balm","available":true,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"30ml","value":"30ml Full Spectrum 2300mg CBD Balm"}]},{"id":"32078844985462","cartId":"32078844985462","title":"20ml Full-Spectrum 1530 mg CBD Balm","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"30ml","value":"20ml Full-Spectrum 1530 mg CBD Balm"}]}],"available":true,"collection":"cosmetics-skin-care","collections":["all","cosmetics-skin-care","most-popular"],"url":"https://cleverbotanics.com/products/aromatic-balm"},{"id":"4385105674358","handle":"natural-organic-cbd-oil-15-full-spectrum1500mg","title":"EdenAromata Full Spectrum Organic CBD Oil - 5% & 20% in 10ml and 30ml bottles","description":"$1e","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/CBD_4500mg_2_4b0d5a59-3c22-474d-828f-c53d3f21f167.jpg?v=1606105773","alt":"EdenAromata Full Spectrum Organic CBD Oil - 5% & 20% in 10ml and 30ml bottles","price":{"amount":"22.00","currencyCode":"GBP"},"tags":["20% CBD","5% CBD","CBD","CBD Oil","Eden Aromata","edible","Entourage Effect","Full Spectrum","Sale","Swiss Organic Partners"],"variants":[{"id":"31403739676790","cartId":"31403739676790","title":"10ml - 5%","available":true,"price":{"amount":"22.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10ml - 5%"}]},{"id":"31403739709558","cartId":"31403739709558","title":"10ml - 20%","available":true,"price":{"amount":"32.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10ml - 20%"}]},{"id":"31418390741110","cartId":"31418390741110","title":"30ml - 5%","available":true,"price":{"amount":"40.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"30ml - 5%"}]},{"id":"31418391789686","cartId":"31418391789686","title":"30ml - 20%","available":true,"price":{"amount":"90.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"30ml - 20%"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","wellness","most-popular"],"url":"https://cleverbotanics.com/products/natural-organic-cbd-oil-15-full-spectrum1500mg"},{"id":"4256297517174","handle":"eden-aromata-broad-spectrum-hemp-extract-oil-24-30ml-3600mg-cbd-high-strength","title":"Super Strength 30ml Hemp Extract Oil - 24% or 30% 7200/9000mg CBD/CBG","description":"$1f","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/EASuperStrengthOil2430ml7200mg.jpg?v=1606107137","alt":"Super Strength 30ml Hemp Extract Oil - 24% or 30% 7200/9000mg CBD/CBG","price":{"amount":"100.00","currencyCode":"GBP"},"tags":["30ml CBD Oil","7200mg CBD","9000mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Full Spectrum","Hemp Extract","High Potency CBD","on sale","outlet","Sale","Super Strength CBD","Swiss Organic Partners"],"variants":[{"id":"31607056957558","cartId":"31607056957558","title":"24% Full spectrum","available":true,"price":{"amount":"100.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"24% Full spectrum"}]},{"id":"39631940812918","cartId":"39631940812918","title":"30% Full Spectrum","available":true,"price":{"amount":"120.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"30% Full Spectrum"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","outlet","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-broad-spectrum-hemp-extract-oil-24-30ml-3600mg-cbd-high-strength"},{"id":"4256296435830","handle":"eden-aromata-broad-spectrum-hemp-extract-oil-24-10ml-1200mg-cbd-high-strength-39-2-after-discount","title":"Super Strength 10ml Hemp Oil 24% 2400mg or 30% 3000mg CBD + CBG","description":"$20","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Full_Spectrum_2400mg_2.jpg?v=1580364359","alt":"Super Strength 10ml Hemp Oil 24% 2400mg or 30% 3000mg CBD + CBG","price":{"amount":"50.00","currencyCode":"GBP"},"tags":["10ml CBD Oil","2400mg CBD","3000mg CBD","CBD Oil","Eden Aromata","Full Spectrum","High Potency","High Potency CBD","Sale","Swiss Grown","Swiss Organic Partners"],"variants":[{"id":"31607089758326","cartId":"31607089758326","title":"24% Full Spectrum","available":true,"price":{"amount":"50.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"24% Full Spectrum"}]},{"id":"39631951855734","cartId":"39631951855734","title":"30% Full Spectrum","available":true,"price":{"amount":"60.00","currencyCode":"GBP"},"options":[{"name":"Material","value":"30% Full Spectrum"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-broad-spectrum-hemp-extract-oil-24-10ml-1200mg-cbd-high-strength-39-2-after-discount"},{"id":"3946844061814","handle":"eden-amorata-full-spectrum-organic-oil-12-30ml-1800mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract 12% 30ml 3600mg CBD/CBG High Strength £48.00","description":"$21","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/FullSpectrum.png?v=1605861712","alt":"Full Spectrum Hemp Extract 12% 30ml 3600mg CBD/CBG High Strength £48.00","price":{"amount":"60.00","currencyCode":"GBP"},"tags":["12% CBD","30ml CBD Oil","3600mg CBD","Broad Spectrum CBD","CBD","CBD Oil","CBG Rich","Eden Aromata","Full Spectrum","Hemp Extract","High Potency","Sale","Swiss Grown","UK Legal CBD"],"variants":[{"id":"31392769671286","cartId":"31392769671286","title":"Full-Spectrum-High Strength Oil 12% 30 ml / 30ml","available":true,"price":{"amount":"60.00","currencyCode":"GBP"},"options":[{"name":"Type","value":"Full-Spectrum-High Strength Oil 12% 30 ml"},{"name":"Size","value":"30ml"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-12-30ml-1800mg-cbd-medium-strength"},{"id":"3942689046646","handle":"eden-amorata-full-spectrum-organic-oil-12-10ml-600mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract 12% 10ml 1200mg CBD High Strength £28","description":"$22","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/Full_Spectrum_10ml.jpg?v=1579959213","alt":"Full Spectrum Hemp Extract 12% 10ml 1200mg CBD High Strength £28","price":{"amount":"35.00","currencyCode":"GBP"},"tags":["10ml CBD Oil","12% CBD","1200mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Hemp Extract","High Potency","Sale","Swiss Grown","UK Legal CBD"],"variants":[{"id":"31392653181046","cartId":"31392653181046","title":"Full-Spectrum High Strength 1200 mg CBD","available":true,"price":{"amount":"35.00","currencyCode":"GBP"},"options":[{"name":"Type","value":"Full-Spectrum High Strength 1200 mg CBD"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-12-10ml-600mg-cbd-medium-strength"},{"id":"3942706282614","handle":"eden-amorata-full-spectrum-organic-oil-6-30ml-600mg-cbd-medium-strength","title":"Full/Broad Spectrum Organic Hemp Extract CBD/CBG Oil 6% (30ml/1800mg)","description":"$23","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/BroadSpectrum1800mg.jpg?v=1606105943","alt":"Full/Broad Spectrum Organic Hemp Extract CBD/CBG Oil 6% (30ml/1800mg)","price":{"amount":"50.00","currencyCode":"GBP"},"tags":["1800mg CBD","30ml CBD Oil","6% CBD","Broad Spectrum CBD","CBD Oil","Eden Aromata","Full Spectrum","Hemp Extract","Sale","Swiss Organic Partners","Value Size"],"variants":[{"id":"31394643542134","cartId":"31394643542134","title":"Full-Spectrum 30ml 6% Hemp Extract CBD OIl","available":true,"price":{"amount":"50.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"Full-Spectrum 30ml 6% Hemp Extract CBD OIl"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","most-popular"],"url":"https://cleverbotanics.com/products/eden-amorata-full-spectrum-organic-oil-6-30ml-600mg-cbd-medium-strength"},{"id":"3946844225654","handle":"eden-aromata-full-spectrum-organic-oil-6-10ml-600mg-cbd-medium-strength","title":"Full Spectrum Hemp Extract CBD Oil 6% (10ml/600mg)","description":"$24","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/600mg.jpg?v=1606106156","alt":"Full Spectrum Hemp Extract CBD Oil 6% (10ml/600mg)","price":{"amount":"30.00","currencyCode":"GBP"},"tags":["6% CBD","600mg CBD","CBD Oil","Eden Aromata","Eden Aromata Products","Hemp Extract","High Bioavailability","MCT Carrier","on sale","outlet","Sale","Swiss Grown"],"variants":[{"id":"31394666512502","cartId":"31394666512502","title":"Full-Spectrum-10ml 6% Hemp Extract CBD Oil","available":true,"price":{"amount":"30.00","currencyCode":"GBP"},"options":[{"name":"Title","value":"Full-Spectrum-10ml 6% Hemp Extract CBD Oil"}]}],"available":true,"collection":"oil-concentrates","collections":["all","oil-concentrates","outlet","most-popular"],"url":"https://cleverbotanics.com/products/eden-aromata-full-spectrum-organic-oil-6-10ml-600mg-cbd-medium-strength"},{"id":"3408900292708","handle":"saffron-uk-herbs-spices-of-eden-aromata","title":"Saffron UK Herbs & Spices of Eden Aromata","description":"$25","seoDescription":"","image":"https://cdn.shopify.com/s/files/1/0096/4748/9124/products/SaffronUK_816x700_74a3ac3c-0236-4e55-91fd-82c66bb9ed5f.jpg?v=1570620434","alt":"Saffron UK Herbs & Spices of Eden Aromata","price":{"amount":"15.00","currencyCode":"GBP"},"tags":["Antioxidant","Culinary Spices","Grade A Saffron","Hand-Picked","Natural Wellness","outlet","Premium Spices","Saffron","UK Saffron"],"variants":[{"id":"26931305447524","cartId":"26931305447524","title":"5 g","available":true,"price":{"amount":"15.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"5 g"}]},{"id":"26931305480292","cartId":"26931305480292","title":"10g","available":true,"price":{"amount":"25.00","currencyCode":"GBP"},"options":[{"name":"Size","value":"10g"}]}],"available":true,"collection":"wellness","collections":["all","wellness","outlet","most-popular"],"url":"https://cleverbotanics.com/products/saffron-uk-herbs-spices-of-eden-aromata"}],"locale":"fr"}],false]}]}]

@@ -59,6 +59,60 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/",
+      "dataRoute": "/index.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/sitemap.xml": {
+      "initialHeaders": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "application/xml",
+        "x-next-cache-tags": "_N_T_/layout,_N_T_/sitemap.xml/layout,_N_T_/sitemap.xml/route,_N_T_/sitemap.xml"
+      },
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/sitemap.xml",
+      "dataRoute": null,
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/_not-found": {
       "initialStatus": 404,
       "experimentalBypassFor": [
@@ -228,60 +282,6 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/": {
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/",
-      "dataRoute": "/index.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
-    "/sitemap.xml": {
-      "initialHeaders": {
-        "cache-control": "public, max-age=0, must-revalidate",
-        "content-type": "application/xml",
-        "x-next-cache-tags": "_N_T_/layout,_N_T_/sitemap.xml/layout,_N_T_/sitemap.xml/route,_N_T_/sitemap.xml"
-      },
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/sitemap.xml",
-      "dataRoute": null,
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
     "/de/contact": {
       "experimentalBypassFor": [
         {
@@ -426,7 +426,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/de/about": {
+    "/de": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -438,9 +438,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/de/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/de.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -450,7 +451,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/en/about": {
+    "/en": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -462,9 +463,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/en/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/en.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -474,7 +476,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/es/about": {
+    "/es": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -486,9 +488,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/es/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/es.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -498,7 +501,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/fr/about": {
+    "/fr": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -510,9 +513,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/fr/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/fr.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -522,7 +526,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/pl/about": {
+    "/pl": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -534,9 +538,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/pl/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/pl.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -546,7 +551,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/pt/about": {
+    "/pt": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -558,9 +563,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": false,
-      "srcRoute": "/[locale]/about",
-      "dataRoute": "/pt/about.rsc",
+      "initialRevalidateSeconds": 900,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/[locale]",
+      "dataRoute": "/pt.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -720,7 +726,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/de": {
+    "/de/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -732,10 +738,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/de.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/de/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -745,7 +750,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/en": {
+    "/en/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -757,10 +762,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/en.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/en/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -770,7 +774,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/es": {
+    "/es/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -782,10 +786,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/es.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/es/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -795,7 +798,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/fr": {
+    "/fr/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -807,10 +810,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/fr.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/fr/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -820,7 +822,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/pl": {
+    "/pl/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -832,10 +834,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/pl.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/pl/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -845,7 +846,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/pt": {
+    "/pt/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -857,10 +858,9 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 900,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/[locale]",
-      "dataRoute": "/pt.rsc",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/[locale]/about",
+      "dataRoute": "/pt/about.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -922,7 +922,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/[locale]/about": {
+    "/[locale]": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -934,10 +934,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "routeRegex": "^/([^/]+?)/about(?:/)?$",
-      "dataRoute": "/[locale]/about.rsc",
+      "routeRegex": "^/([^/]+?)(?:/)?$",
+      "dataRoute": "/[locale].rsc",
       "fallback": null,
-      "dataRouteRegex": "^/([^/]+?)/about\\.rsc$",
+      "dataRouteRegex": "^/([^/]+?)\\.rsc$",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -972,7 +972,7 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/[locale]": {
+    "/[locale]/about": {
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -984,10 +984,10 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "routeRegex": "^/([^/]+?)(?:/)?$",
-      "dataRoute": "/[locale].rsc",
+      "routeRegex": "^/([^/]+?)/about(?:/)?$",
+      "dataRoute": "/[locale]/about.rsc",
       "fallback": null,
-      "dataRouteRegex": "^/([^/]+?)\\.rsc$",
+      "dataRouteRegex": "^/([^/]+?)/about\\.rsc$",
       "allowHeader": [
         "host",
         "x-matched-path",
